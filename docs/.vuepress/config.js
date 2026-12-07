@@ -100,7 +100,8 @@ module.exports = {                      //./deploy.sh
           { title: "Spring", path: "/BackendEngineering/二、Spring企业开发核心框架.md" },
           { title: "Spring MVC", path: "/BackendEngineering/三、Spring MVC控制层框架.md" },
           { title: "MyBatis", path: "/BackendEngineering/四、MyBatis持久层框架.md" },
-          { title: "SSM整合实战", path: "/BackendEngineering/五、SSM整合实战.md" }
+          { title: "SSM整合实战", path: "/BackendEngineering/五、SSM整合实战.md" },
+          { title: "SpringBoot", path: "/BackendEngineering/SpringBoot.md" }
         ],
       }
     ], // 侧边栏配置
