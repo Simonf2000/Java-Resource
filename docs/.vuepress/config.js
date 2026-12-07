@@ -98,7 +98,8 @@ module.exports = {                      //./deploy.sh
         children: [
           { title: "Maven", path: "/BackendEngineering/一、Maven依赖管理项目构建工具.md" },
           { title: "Spring", path: "/BackendEngineering/二、Spring企业开发核心框架.md" },
-          { title: "Spring MVC", path: "/BackendEngineering/三、Spring MVC控制层框架.md" }
+          { title: "Spring MVC", path: "/BackendEngineering/三、Spring MVC控制层框架.md" },
+          { title: "MyBatis", path: "/BackendEngineering/四、MyBatis持久层框架.md" }
         ],
       }
     ], // 侧边栏配置
