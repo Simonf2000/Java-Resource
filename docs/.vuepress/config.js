@@ -101,7 +101,22 @@ module.exports = {                      //./deploy.sh
           { title: "Spring MVC", path: "/BackendEngineering/三、Spring MVC控制层框架.md" },
           { title: "MyBatis", path: "/BackendEngineering/四、MyBatis持久层框架.md" },
           { title: "SSM整合实战", path: "/BackendEngineering/五、SSM整合实战.md" },
-          { title: "SpringBoot", path: "/BackendEngineering/SpringBoot.md" }
+          {
+            title: "Linux",
+            collapsable: true,
+            children: [
+              { title: "Linux入门", path: "/BackendEngineering/1 第一章 Linux 入门.md" },
+              { title: "VMware的使用", path: "/BackendEngineering/2 第二章 VMware的使用.md" },
+              { title: "Linux的目录结构", path: "/BackendEngineering/3 第三章 Linux的目录结构.md" },
+              { title: "VI和VIM编辑器", path: "/BackendEngineering/4 第四章 VI和VIM编辑器.md" },
+              { title: "虚拟机网络配置", path: "/BackendEngineering/5 第五章 虚拟机网络配置.md" },
+              { title: "虚拟机管理操作", path: "/BackendEngineering/6 第六章 虚拟机管理操作.md" },
+              { title: "远程工具的使用", path: "/BackendEngineering/7 第七章 远程工具的使用.md" },
+              { title: "常见Linux命令", path: "/BackendEngineering/8 第八章 常见Linux命令.md" },
+              { title: "软件包管理", path: "/BackendEngineering/9 第九章 软件包管理.md" },
+              { title: "服务环境搭建", path: "/BackendEngineering/10 第十章 服务环境搭建.md" }
+            ]
+          }
         ],
       }
     ], // 侧边栏配置
