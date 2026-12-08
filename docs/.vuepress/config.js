@@ -101,6 +101,10 @@ module.exports = {                      //./deploy.sh
           { title: "Spring MVC", path: "/BackendEngineering/三、Spring MVC控制层框架.md" },
           { title: "MyBatis", path: "/BackendEngineering/四、MyBatis持久层框架.md" },
           { title: "SSM整合实战", path: "/BackendEngineering/五、SSM整合实战.md" },
+          { title: "Redis", path: "/BackendEngineering/Redis.md" },
+          { title: "Git", path: "/BackendEngineering/Git.md" },
+          { title: "禅道", path: "/BackendEngineering/禅道.md" },
+          { title: "前端复习", path: "/BackendEngineering/前端复习.md" },
           {
             title: "Linux",
             collapsable: true,
