@@ -10,9 +10,9 @@
 
 ### 1.1 什么是NoSQL数据库(Map)
 
-> NoSQL(NoSQL = Not Only SQL )，意即“不仅仅是SQL”，泛指非关系型的数据库。
+NoSQL(NoSQL = Not Only SQL )，意即“不仅仅是SQL”，泛指非关系型的数据库。
 
-> NoSQL 不依赖业务逻辑方式存储，而以简单的key-value模式存储。因此大大的增加了数据库的扩展能力。
+NoSQL 不依赖业务逻辑方式存储，而以简单的key-value模式存储。因此大大的增加了数据库的扩展能力。
 
 -   不遵循SQL标准。
 -   不支持ACID。
@@ -33,7 +33,7 @@
 
 #### 1.4.1 Memcached
 
-![](image\1_ZAenux9BxO.png)
+![](image/1_ZAenux9BxO.png)
 
 1 很早出现的NoSql数据库
 
@@ -45,7 +45,7 @@
 
 #### 1.4.2 Redis
 
-![](image\2_zD1nWTB8pS.png)
+![](image/2_zD1nWTB8pS.png)
 
 1 几乎覆盖了Memcached的绝大部分功能
 
@@ -57,7 +57,7 @@
 
 #### 1.4.3 MongoDB
 
-![](image\3_DXOckvzGcV.png)
+![](image/3_DXOckvzGcV.png)
 
 1 高性能、开源、模式自由(schema free)的**文档型数据库**
 
@@ -75,7 +75,7 @@
 
 查看连接[**http://db-engines.com/en/ranking**](http://db-engines.com/en/ranking "http://db-engines.com/en/ranking")
 
-![image-20230627115200495](image\image-20230627115200495.png)
+![image-20230627115200495](image/image-20230627115200495.png)
 
 
 
@@ -107,11 +107,11 @@
 
 1 高频次，热门访问的数据，降低数据库IO
 
-![](image\h9_KHaeI98xIn.png)
+![](image/h9_KHaeI98xIn.png)
 
 ### 1.2 多样的数据结构存储持久化数据
 
-![](image\h10_RMycEgflpU.png)
+![](image/h10_RMycEgflpU.png)
 
 
 
@@ -119,77 +119,77 @@
 
 ### 2.1 Redis的官网和下载
 
-> 官网
+官网
 
 | Redis官方网站 | Redis中文官方网站                                       |
 | ------------- | ------------------------------------------------------- |
 | xiu gai       | [http://redis.cn/](http://redis.cn/ "http://redis.cn/") |
 
-![image-20230627115445004](image\image-20230627115445004.png)
+![image-20230627115445004](image/image-20230627115445004.png)
 
 
 
-![image-20230627115514919](image\image-20230627115514919.png)
+![image-20230627115514919](image/image-20230627115514919.png)
 
 ### 2.2 Redis安装
 
-> 第一步 下载redis及版本选择
+第一步 下载redis及版本选择
 
 - 7. 0.10 for Linux（redis-7.0.10.tar.gz）或者安装新版本
 
-  ![image-20230627115822984](image\image-20230627115822984.png)
+  ![image-20230627115822984](image/image-20230627115822984.png)
 -   不用考虑在windows环境下对Redis的支持
 
-![](image\r3_ZbbjGyf50w.png)
+![](image/r3_ZbbjGyf50w.png)
 
-> 第二步 下载安装最新版本的gcc编译器
+第二步 下载安装最新版本的gcc编译器
 
 - 安装C语言环境
 
-  ```纯文本
+  ```text
   yum -y install gcc
   ```
 
 - 测试安装是否成功
 
-  ```纯文本
+  ```text
   gcc --version
   ```
 
-  ![](image\r4_yy-zDaF8fI.png)
+  ![](image/r4_yy-zDaF8fI.png)
 
-> 第三步 上传redis-7.0.10.tar.gz放/opt目录
+第三步 上传redis-7.0.10.tar.gz放/opt目录
 
-> 第四步 解压命令：tar -zxvf redis-7.0.10.tar.gz
+第四步 解压命令：tar -zxvf redis-7.0.10.tar.gz
 
-> 第五步 解压完成后进入目录：cd redis-7.0.10
+第五步 解压完成后进入目录：cd redis-7.0.10
 
-> 第六步 在redis-7.0.10目录下再次执行make命令（只是编译好）
+第六步 在redis-7.0.10目录下再次执行make命令（只是编译好）
 
 - 如果没有准备好C语言编译环境，make 会报错
 
   -   Jemalloc/jemalloc.h：没有那个文件
-      ![](image\r5_7hJkvtN7Ei.png)
+      ![](image/r5_7hJkvtN7Ei.png)
   -   此时解决方案:运行make distclean
 
-  ```纯文本
+  ```text
   make disclean
   ```
 
-  ![](image\r6_XYBfZILlLQ.png)
+  ![](image/r6_XYBfZILlLQ.png)
 
   -   安装好 gcc后再次make
-      ![](image\r7_E9OzTv8geu.png)
+      ![](image/r7_E9OzTv8geu.png)
 
-> 第七步 跳过make test,继续执行make install
+第七步 跳过make test,继续执行make install
 
-![](image\r8_HUpdPPasWH.png)
+![](image/r8_HUpdPPasWH.png)
 
 ### 2.3 Redis的启动和停止
 
 #### 2.3.1 查看安装目录
 
-```纯文本
+```text
 cd /usr/local/bin
 ```
 
@@ -202,7 +202,7 @@ cd /usr/local/bin
 
 #### 2.3.2 前台启动方式
 
-```纯文本
+```text
 redis-server  配置文件[后台启动即可]
 ```
 
@@ -212,34 +212,32 @@ redis-server  配置文件[后台启动即可]
 
 -   在/root目录下创建myredis目录,用于存储启动使用的配置文件
 
-```纯文本
+```text
 cd /root
 mkdir myredis
 ```
 
 -   拷贝一份redis.conf到myredis目录
 
-```纯文本
+```text
 cp /opt/redis-7.0.10/redis.conf /root/myredis
 ```
 
 -   修改配置文件中的内容         daemonize no改成yes&#x20;
 
-```纯文本
 修改redis.conf(257行附近?或者搜索 ) 文件将里面的daemonize no 改成 yes，让服务在后台启动  
-```
 
 -   修改配置文件中的 bind ,注释该配置,取消绑定仅主机登录
 -   修改protected-mode 为no,取消保护模式
 -   启动redis时,使用我们自己修改之后的配置文件
 
-```纯文本
+```text
 redis-server /root/myredis/redis.conf
 ```
 
 -   查看服务启动状态
 
-```纯文本
+```text
 ps -ef | grep redis
 ```
 
@@ -294,14 +292,12 @@ Alessia **Merz**
 
 ##### （2）数据库操作
 
-```纯文本
-默认16个数据库，类似数组下标从0开始，初始默认使用0号库
-使用命令 select <dbid>来切换数据库。如: select 8
-统一密码管理，所有库同样密码。
-dbsize查看当前数据库的key的数量
-flushdb清空当前库
-flushall通杀全部库
-```
+- 默认有 16 个数据库，类似数组下标从 0 开始，初始默认使用 0 号库。
+- 使用命令 `select <dbid>` 切换数据库，例如 `select 8`。
+- 所有库使用相同密码。
+- `dbsize` 查看当前数据库的 key 数量。
+- `flushdb` 清空当前库。
+- `flushall` 清空全部库。
 
 
 
@@ -323,7 +319,7 @@ Redis 之所以快速，是由于以下几个关键因素：
 
 需要注意的是，多路 I/O 复用对于 Redis 等单线程模型的数据库是非常适用的，但对于多线程或多进程的数据库，可能采用其他并发处理策略。
 
-![image-20230706100628816](image\image-20230706100628816.png)
+![image-20230706100628816](image/image-20230706100628816.png)
 
 
 
@@ -337,14 +333,12 @@ redis的存储时 key-value形式的,这里的五大类型指的是 value的五�
 
 2 相关命令
 
-```纯文本
-1 如何对键进行一些操作
-2 String类型的value值如何进行操作
-3 List 类型的value如何进行操作
-4 Set类型的value如何进行操作
-5 Hash类型的value如何进行操作
-6 Zset类型的value如何进行操作
-```
+1. 如何对键进行操作
+2. 如何操作 String 类型的 value
+3. 如何操作 List 类型的 value
+4. 如何操作 Set 类型的 value
+5. 如何操作 Hash 类型的 value
+6. 如何操作 Zset 类型的 value
 
 3redis常见数据类型操作命令的帮助文档
 
@@ -402,14 +396,14 @@ redis的存储时 key-value形式的,这里的五大类型指的是 value的五�
 | setex \<key> <过期时间> \<value>              | 设置键值的同时，设置过期时间，单位秒。                       |
 | getset \<key>\<value>                         | 以新换旧，设置了新值同时获得旧值。                           |
 
-> redis指令运行的原子性
+**Redis 指令运行的原子性**
 
 -   所谓原子操作是指不会被线程调度机制打断的操作；这种操作一旦开始，就一直运行到结束，中间不会有任何 context switch （切换到另一个线程）。
     -   （1）在单线程中， 能够在单条指令中完成的操作都可以认为是"原子操作"，因为中断只能发生于指令之间。
     -   （2）在多线程中，不能被其它进程（线程）打断的操作就叫原子操作。
     -   （3）Redis单命令的原子性主要得益于的单线程。
 
-> 问题 JAVA中的 a++ 是否具有原子性
+问题 JAVA中的 a++ 是否具有原子性
 
 **原子性：**即不可分割性。比如 a=0；（a非long和double类型） 这个操作是不可分割的，那么我们说这个操作是原子操作。再比如：a++； 这个操作实际是a = a + 1；是可分割的，所以他不是一个原子操作。非原子操作都会存在线程安全问题，需要**使用同步技术（sychronized）或者锁（Lock）来让它变成一个原子操作**。一个操作是原子操作，那么我们称它具有原子性。
 
@@ -417,7 +411,7 @@ redis的存储时 key-value形式的,这里的五大类型指的是 value的五�
 
 String的数据结构为简单动态字符串(Simple Dynamic String,缩写SDS)。是可以修改的字符串，内部结构实现上类似于Java的ArrayList，采用预分配冗余空间的方式来减少内存的频繁分配.
 
-![](image\t2_PyJD5svSPN.png)
+![](image/t2_PyJD5svSPN.png)
 
 如图中所示，内部为当前字符串实际分配的空间capacity一般要高于实际字符串长度len。当字符串长度小于1M时，扩容都是加倍现有的空间，如果超过1M，扩容时一次只会多扩1M的空间。需要注意的是字符串最大长度为512M。
 
@@ -429,7 +423,7 @@ String的数据结构为简单动态字符串(Simple Dynamic String,缩写SDS)�
 
 单键多值, 一个键下的value是一个List.Redis 列表是简单的字符串列表，按照插入顺序排序。你可以添加一个元素到列表的头部（左边）或者尾部（右边）。它的底层实际是个双向链表，对两端的操作性能很高，通过索引下标的操作中间的节点性能会较差。
 
-![](image\t3_-u-scVSY5m.png)
+![](image/t3_-u-scVSY5m.png)
 
 ### 3.2 常用命令
 
@@ -451,7 +445,7 @@ String的数据结构为简单动态字符串(Simple Dynamic String,缩写SDS)�
 
 List的数据结构为快速链表quickList。首先在列表元素较少的情况下会使用一块连续的内存存储，这个结构是ziplist，也即是压缩列表。它将所有的元素紧挨着一起存储，分配的是一块连续的内存。当数据量比较多的时候才会改成quicklist。因为普通的链表需要的附加指针空间太大，会比较浪费空间。比如这个列表里存的只是int类型的数据，结构上还需要两个额外的指针prev和next。
 
-![](image\t4_m8O96K0uZ0.png)
+![](image/t4_m8O96K0uZ0.png)
 
 Redis将链表和ziplist结合起来组成了quicklist。也就是将多个ziplist使用双向指针串起来使用。这样既满足了快速的插入删除性能，又不会出现太大的空间冗余。
 
@@ -496,15 +490,15 @@ Redis hash 是一个键值对集合。Redis hash是一个string类型的field和
 
 - 方式1  单key+序列化 .问题:每次修改用户的某个属性需要，先反序列化改好后再序列化回去。开销较大。
 
-  ![image-20230706110321231](image\image-20230706110321231.png)
+  ![image-20230706110321231](image/image-20230706110321231.png)
 
 - 方式2 多key-value .问题:用户ID数据冗余 &#x20;
 
-  ![image-20230706110341117](image\image-20230706110341117.png)
+  ![image-20230706110341117](image/image-20230706110341117.png)
 
 - 方式3 单key + 多(field+value)
 
-![image-20230706110256007](image\image-20230706110256007.png)
+![image-20230706110256007](image/image-20230706110256007.png)
 
 * **通过 key(用户ID) + field(属性标签) 就可以操作对应属性数据了，既不需要重复存储数据，也不会带来序列化和并发修改控制的问题**&#x20;
 
@@ -512,14 +506,14 @@ Redis hash 是一个键值对集合。Redis hash是一个string类型的field和
 
 | 语法                                                 | 功能                                                         |
 | ---------------------------------------------------- | ------------------------------------------------------------ |
-| hset \<key>\<field>\<value><field>\<value>           | 给\<key>集合中的 \<field>键赋值\<value>                      |
-| hget \<key1>\<field>                                 | 从\<key1>集合\<field>取出 value                              |
-| hmset \<key1>\<field1>\<value1>\<field2>\<value2>... | 批量设置hash的值                                             |
-| hexists\<key1>\<field>                               | 查看哈希表 key 中，给定域 field 是否存在。                   |
-| hkeys \<key>                                         | 列出该hash集合的所有field                                    |
-| hvals \<key>                                         | 列出该hash集合的所有value                                    |
-| hincrby \<key>\<field>\<increment>                   | 为哈希表 key 中的域 field 的值加上增量 1 -1                  |
-| hsetnx \<key>\<field>\<value>                        | 将哈希表 key 中的域 field 的值设置为 value ，当且仅当域 field 不存在 . |
+| `hset <key> <field> <value> <field> <value>`        | 给 `<key>` 集合中的 `<field>` 键赋值 `<value>`              |
+| `hget <key1> <field>`                               | 从 `<key1>` 集合的 `<field>` 取出 value                     |
+| `hmset <key1> <field1> <value1> <field2> <value2>...` | 批量设置 hash 的值                                           |
+| `hexists <key1> <field>`                            | 查看哈希表 key 中，给定域 field 是否存在。                   |
+| `hkeys <key>`                                        | 列出该 hash 集合的所有 field                                 |
+| `hvals <key>`                                        | 列出该 hash 集合的所有 value                                 |
+| `hincrby <key> <field> <increment>`                 | 为哈希表 key 中的域 field 的值加上增量 1 或 -1。             |
+| `hsetnx <key> <field> <value>`                      | 将哈希表 key 中的域 field 的值设置为 value，当且仅当域 field 不存在。 |
 
 ### 5.3 数据结构
 
@@ -549,7 +543,7 @@ Redis有序集合zset与普通集合set非常相似，是一个没有重复元�
 
 案例：如何利用zset实现一个文章访问量的排行榜？
 
-![](image\r1_p0CpjaSfLZ.png)
+![](image/r1_p0CpjaSfLZ.png)
 
 ### 6.3 数据结构
 
@@ -641,13 +635,11 @@ SortedSet(zset)是Redis提供的一个非常特别的数据结构，一方面它
 
 ## 第一节 Jedis简介
 
-```纯文本
  Redis不仅是使用命令来操作，现在基本上主流的语言都有客户端支持，比如java、C、C#、C++、php、Node.js、Go等。在官方网站里列一些Java的客户端，有Jedis、Redisson、Jredis、JDBC-Redis、等其中官方推荐使用Jedis和Redisson。 在企业中用的最多的就是Jedis。Jedis提供了完整Redis命令，而Redisson有更多分布式的容器实现。
-```
 
 ## 第二节 环境准备
 
-> 1 创建maven普通项目,导入如下依赖
+**1. 创建 Maven 普通项目，导入如下依赖**
 
 ```xml
 <dependency>
@@ -664,13 +656,13 @@ SortedSet(zset)是Redis提供的一个非常特别的数据结构，一方面它
 </dependency>
 ```
 
-> 2 虚拟机和Redis设置
+**2. 配置虚拟机和 Redis**
 
 -   禁用Linux的防火墙：Linux(CentOS7)里执行命令
 -   systemctl stop/disable firewalld.service
 -   redis.conf中注释掉bind 127.0.0.1 ,然后 protected-mode 的值设置为no
 
-> 3 测试JAVA程序和Redis之间的通信
+**3. 测试 Java 程序和 Redis 之间的通信**
 
 ```java
 package com.atguigu.jedis;
@@ -855,7 +847,7 @@ jedis.zadd("zkey",map);
 
 https://spring.io/projects/spring-data-redis
 
-> SpringData模块是SpringBoot中对各种数据操作的单元,集成对各种数据库的简化操作方式,其中对Redis数据库操作的模块叫做spring-data-redis!
+SpringData模块是SpringBoot中对各种数据操作的单元,集成对各种数据库的简化操作方式,其中对Redis数据库操作的模块叫做spring-data-redis!
 
 * 提供了不同Redis客户端的整合(Jedis和Lettuce)
 * 提供了简化操作api对象,RedisTemplate
@@ -863,11 +855,11 @@ https://spring.io/projects/spring-data-redis
 * 支持数据序列化和反序列化存储
 * 更方便集成到SpringBoot环境等等
 
-![1698119929972](image\1698119929972.png)
+![1698119929972](image/1698119929972.png)
 
 ### 5.1.2 SpringDataRedis方法分组介绍
 
->  SpringDataRedis提供的直接操作api对象为RedisTemplate,我们先了解下,他针对数据操作的方法有哪些!
+SpringDataRedis提供的直接操作api对象为RedisTemplate,我们先了解下,他针对数据操作的方法有哪些!
 
 |           方法名            |    操作数据类型    |
 | :-------------------------: | :----------------: |
@@ -879,7 +871,7 @@ https://spring.io/projects/spring-data-redis
 
 ## 5.2 创建工程
 
-![image-20230627195300172](image\image-20230627195300172.png)
+![image-20230627195300172](image/image-20230627195300172.png)
 
 
 
@@ -1024,11 +1016,11 @@ public class SpringBootRedisTest {
 
 1. 问题演示和解释
 
-   ![1698138932563](image\1698138932563.png)
+   ![1698138932563](image/1698138932563.png)
 
    我们发现,代码存储key="name"到了redis变了样,这是因为redis有自带的序列化器转化的时的问题!
 
-   ![1698140064929](image\1698140064929.png)
+   ![1698140064929](image/1698140064929.png)
 
    序列化器配置位置和默认配置代码:
 
@@ -1127,7 +1119,7 @@ public class RedisTemplateConfig {
 
 ## 5.8 RedisTemplate其他方法
 
-> 测试使用redisTemplate其他的方法! 
+**测试 RedisTemplate 的其他方法**
 
 ```java
 @SpringBootTest(classes = Main.class)
@@ -1236,60 +1228,48 @@ public class SpringRedisTest {
 
 ### （1） bind绑定连接IP
 
-```纯文本
 默认情况bind=127.0.0.1只能接受本机的访问请求,不写的情况下，无限制接受任何ip地址的访问,生产环境肯定要写你应用服务器的地址；服务器是需要远程访问的，所以需要将其注释掉.如果开启了protected-mode，那么在没有设定bind ip且没有设密码的情况下，Redis只允许接受本机的响应
-```
 
-![image-20230706115102403](image\image-20230706115102403.png)
+![image-20230706115102403](image/image-20230706115102403.png)
 
-```纯文本
 保存配置，停止服务，重启启动查看进程，不再限制是本机访问了。
-```
 
-![image-20230706115212609](image\image-20230706115212609.png)
+![image-20230706115212609](image/image-20230706115212609.png)
 
-```纯文本
 这里完成之后,就可以在window上安装一个redis客户端,连接虚拟机上的redis服务了
-```
 
 
 
 ### （2） 端口号： 6379
 
-![image-20230706115349569](image\image-20230706115349569.png)
+![image-20230706115349569](image/image-20230706115349569.png)
 
 
 
 ### （3）tcp-backlog 连接队列
 
-```纯文本
   设置tcp的backlog，backlog其实是一个连接队列，backlog队列总和=未完成三次握手队列 + 已经完成三次握手队列。在高并发环境下你需要一个高backlog值来避免慢客户端连接问题。
 
 ​  注意Linux内核会将这个值减小到/proc/sys/net/core/somaxconn的值（128），所以需要确认增大/proc/sys/net/core/somaxconn和/proc/sys/net/ipv4/tcp_max_syn_backlog（128）两个值来达到想要的效果
-```
 
-![image-20230706115554212](image\image-20230706115554212.png)
+![image-20230706115554212](image/image-20230706115554212.png)
 
 
 
 ### （4）timeout连接超时
 
-```纯文本
 一个空闲的客户端维持多少秒会关闭，0表示关闭该功能。即永不关闭。
-```
 
-![image-20230706115650664](image\image-20230706115650664.png)
+![image-20230706115650664](image/image-20230706115650664.png)
 
 
 
 ### （5）tcp-keepalive  连接心跳检测
 
-```纯文本
 对访问客户端的一种心跳检测，每个n秒检测一次。
 单位为秒，如果设置为0 则不会进行Keepalive检测，建议设置成60  
-```
 
-![image-20230706115754570](image\image-20230706115754570.png)
+![image-20230706115754570](image/image-20230706115754570.png)
 
 
 
@@ -1297,71 +1277,59 @@ public class SpringRedisTest {
 
 ### （1）UNITS单位
 
-```纯文本
  配置大小单位,开头定义了一些基本的度量单位，只支持bytes，不支持bit,大小写不敏感
-```
 
-![image-20230706120047530](image\image-20230706120047530.png)
+![image-20230706120047530](image/image-20230706120047530.png)
 
 
 
 ### （2）INCLUDES包含
 
-```纯文本
 在当前配置文件中引入其他配置文件中的内容,一般都是引入一些公共配置
-```
 
-![image-20230706120131180](image\image-20230706120131180.png)
+![image-20230706120131180](image/image-20230706120131180.png)
 
 
 
 ### （3）daemonize 后台进程
 
-```纯文本
 是否为后台进程，设置为yes ,守护进程，后台启动
-```
 
-![image-20230706120319825](image\image-20230706120319825.png)
+![image-20230706120319825](image/image-20230706120319825.png)
 
 
 
 ### （4）pidfile 进程ID文件
 
-```纯文本
 存放pid文件的位置，每个实例会产生一个不同的pid文件
-```
 
-![image-20230706120451425](image\image-20230706120451425.png)
+![image-20230706120451425](image/image-20230706120451425.png)
 
 
 
 ### （5）databases 16&#x20;
 
-```纯文本
-设定库的数量 默认16，默认数据库为0，可以使用SELECT <dbid>命令在连接上指定数据库id
-```
+设定库的数量，默认 16 个，默认数据库为 0，可以使用 `SELECT <dbid>` 命令在连接上指定数据库 ID。
 
-![image-20230706120627340](image\image-20230706120627340.png)
+![image-20230706120627340](image/image-20230706120627340.png)
 
 
 
 ## 第三节 SECURITY安全配置
 
-> 1 设置密码
+**1. 设置密码**
 
-![image-20230706120811624](image\image-20230706120811624.png)
+![image-20230706120811624](image/image-20230706120811624.png)
 
-```纯文本
 访问密码的查看、设置和取消
 在命令中设置密码，只是临时的。重启redis服务器，密码就还原了。
 永久设置，需要再配置文件中进行设置。
-```
 
-![image-20230706121200103](image\image-20230706121200103.png)
+![image-20230706121200103](image/image-20230706121200103.png)
 
 **重新连接客户端测试**
 
-![image-20230706121253744](image\image-20230706121253744.png)
+![image-20230706121253744](image/image-20230706121253744.png)
 
 
 
@@ -1373,7 +1341,7 @@ public class SpringRedisTest {
 -   默认情况下为10000个客户端。
 -   如果达到了此限制，redis则会拒绝新的连接请求，并且向这些连接请求方发出“max number of clients reached”以作回应。
 
-![image-20230706121546036](image\image-20230706121546036.png)
+![image-20230706121546036](image/image-20230706121546036.png)
 
 
 
@@ -1384,7 +1352,7 @@ public class SpringRedisTest {
 -   如果redis无法根据移除规则来移除内存中的数据，或者设置了“不允许移除”，那么redis则会针对那些需要申请内存的指令返回错误信息，比如SET、LPUSH等。
 -   但是对于无内存申请的指令，仍然会正常响应，比如GET等。如果你的redis是主redis（说明你的redis有从redis），那么在设置内存使用上限时，需要在系统中留出一些内存空间给同步队列缓存，只有在你设置的是“不移除”的情况下，才不用考虑这个因素。
 
-![image-20230706121729584](image\image-20230706121729584.png)
+![image-20230706121729584](image/image-20230706121729584.png)
 
 
 
@@ -1404,7 +1372,7 @@ public class SpringRedisTest {
 
 `maxmemory-policy` 可根据您的具体需求进行配置，选择适合您应用程序的置换策略。请注意，设置不当的策略可能会导致数据丢失或性能问题，因此建议根据具体场景进行测试和评估。
 
-![image-20230706121843454](image\image-20230706121843454.png)
+![image-20230706121843454](image/image-20230706121843454.png)
 
 
 
@@ -1413,7 +1381,7 @@ public class SpringRedisTest {
 -   设置样本数量，LRU算法和最小TTL算法都并非是精确的算法，而是估算值，所以你可以设置样本的大小，redis默认会检查这么多个key并选择其中LRU的那个。
 -   一般设置3到7的数字，数值越小样本越不准确，但性能消耗越小。
 
-![image-20230706122145032](image\image-20230706122145032.png)
+![image-20230706122145032](image/image-20230706122145032.png)
 
 -   设置为 10，那么 Redis 将会增加额外的 CPU 开销以保证接近真正的 LRU 性能
 
@@ -1435,9 +1403,7 @@ public class SpringRedisTest {
 
 ### 1.1 Redis事务的定义
 
-```text
   Redis事务是一个单独的隔离操作：事务中的所有命令都会序列化、按顺序地执行。事务在执行的过程中，不会被其他客户端发送来的命令请求所打断。Redis事务的主要作用就是串联多个命令防止别的命令插队。
-```
 
 ### 1.2 Redis事务控制命令
 
@@ -1447,76 +1413,65 @@ public class SpringRedisTest {
 | exec    | 执行队列中的命令 |
 | discard | 取消组队         |
 
-```纯文本
 从输入Multi命令开始，输入的命令都会依次进入命令队列中，但不会执行，直到输入Exec后，Redis会将之前的命令队列中的命令依次执行。组队的过程中可以通过discard取消组队
-```
 
-![](image\图片_j3Vmrz98DG.png)
+![](image/图片_j3Vmrz98DG.png)
 
-> 情况1 ,组队成功,提交成功
+**情况 1：组队成功，提交成功**
 
-![image-20230706135508396](image\image-20230706135508396.png)
+![image-20230706135508396](image/image-20230706135508396.png)
 
 
 
 ### 1.3 Redis事务错误处理
 
-> 情况2,组队报错,提交失败：提交失败组队中某个命令出现了报告错误，执行时整个的所有队列都会被取消
+**情况 2：组队报错，提交失败。**组队时某个命令出错，执行时整个命令队列都会被取消。
 
-![](image\图片_RO0ZBPMI7z.png)
+![](image/图片_RO0ZBPMI7z.png)
 
-![image-20230706135937567](image\image-20230706135937567.png)
+![image-20230706135937567](image/image-20230706135937567.png)
 
 
 
-> 情况3, 组队成功,提交时有成功有失败。如果执行阶段某个命令报出了错误，则只有报错的命令不会被执行，其他的命令都会执行，不会回滚。
+情况3, 组队成功,提交时有成功有失败。如果执行阶段某个命令报出了错误，则只有报错的命令不会被执行，其他的命令都会执行，不会回滚。
 
-![](image\图片_34Jqqsr3Gw.png)
+![](image/图片_34Jqqsr3Gw.png)
 
-![image-20230706140338715](image\image-20230706140338715.png)
+![image-20230706140338715](image/image-20230706140338715.png)
 
 
 
 ### 1.4 Redis事务和锁案例
 
-> 场景说明
+场景说明
 
-```纯文本
-想想一个场景：有很多人有你的账户,同时去参加双十一抢购  
-一个请求想给金额减8000
-一个请求想给金额减5000
-一个请求想给金额减1000
-```
+场景：多人同时抢购并操作同一个账户：
 
-![](image\图片_mhYf7Haj0b.png)
+- 一个请求想给金额减 8000。
+- 一个请求想给金额减 5000。
+- 一个请求想给金额减 1000。
 
-> **悲观锁**
+![](image/图片_mhYf7Haj0b.png)
 
-```纯文本
+**悲观锁**
+
 悲观锁(Pessimistic Lock), 顾名思义，就是很悲观，每次去拿数据的时候都认为别人会修改，所以每次在拿数据的时候都会上锁，这样别人想拿这个数据就会block直到它拿到锁。传统的关系型数据库里边就用到了很多这种锁机制，比如行锁，表锁等，读锁，写锁等，都是在做操作之前先上锁。
-```
 
-![](image\图片_AZCbv_l8bV.png)
+![](image/图片_AZCbv_l8bV.png)
 
-> **乐观锁**
+**乐观锁**
 
-```纯文本
 乐观锁(Optimistic Lock), 顾名思义，就是很乐观，每次去拿数据的时候都认为别人不会修改，所以不会上锁，但是在更新的时候会判断一下在此期间别人有没有去更新这个数据，可以使用版本号等机制。乐观锁适用于多读的应用类型，这样可以提高吞吐量。Redis就是利用这种check-and-set机制实现事务的。
-```
 
-![](image\图片_dAWahkQ1CZ.png)
+![](image/图片_dAWahkQ1CZ.png)
 
-> **监视和取消监视key**
+**监视和取消监视 key**
 
-```纯文本
 在执行multi之前，先执行watch key1 [key2],可以监视一个(或多个) key ，如果在事务**执行之前这个(或这些) key 被其他命令所改动，那么事务将被打断。**
-```
 
-![image-20230706141601678](image\image-20230706141601678.png)
+![image-20230706141601678](image/image-20230706141601678.png)
 
-```纯文本
 取消 WATCH 命令对所有 key 的监视。如果在执行 WATCH 命令之后，EXEC 命令或DISCARD 命令先被执行了的话，那么就不需要再执行UNWATCH 了。 
-```
 
 
 
@@ -1570,28 +1525,24 @@ public void performTransaction() {
 
 ### 2.1 什么是LUA
 
-> 什么是LUA脚本
+什么是LUA脚本
 
-![](image\图片_g1e6OrgrfS.png)
+![](image/图片_g1e6OrgrfS.png)
 
-```text
 Lua 是一个小巧的[脚本语言](http://baike.baidu.com/item/脚本语言)，Lua脚本可以很容易的被C/C++ 代码调用，也可以反过来调用C/C++的函数，Lua并没有提供强大的库，一个完整的Lua解释器不过200k，所以Lua不适合作为开发独立应用程序的语言，而是作为嵌入式脚本语言。很多应用程序、游戏使用LUA作为自己的嵌入式脚本语言，以此来实现可配置性、可扩展性。这其中包括魔兽争霸地图、魔兽世界、博德之门、愤怒的小鸟等众多游戏插件或外挂。
-```
 
-> LUA脚本的优势
+LUA脚本的优势
 
-```纯文本
 将复杂的或者多步的redis操作，写为一个脚本，一次提交给redis执行，减少反复连接redis的次数。提升性能。
 LUA脚本是类似redis事务，有一定的原子性，不会被其他命令插队，可以完成一些redis事务性的操作。但是注意redis的lua脚本功能，只有在Redis 2.6以上的版本才可以使用。利用lua脚本淘汰用户，解决超卖问题。redis 2.6版本以后，通过lua脚本解决争抢问题，实际上是redis利用其单线程的特性，用任务队列的方式解决多任务并发问题。
-```
 
-![](image\图片_XF01-BEOSG.png)
+![](image/图片_XF01-BEOSG.png)
 
 
 
 ### 2.2 创建SpringBoot工程
 
-![image-20230706154943584](image\image-20230706154943584.png)
+![image-20230706154943584](image/image-20230706154943584.png)
 
 
 
@@ -1637,9 +1588,9 @@ spring.data.redis.port=6379
 
 创建文件夹lua，创建脚本文件test.lua
 
-![image-20230706155329622](image\image-20230706155329622.png)
+![image-20230706155329622](image/image-20230706155329622.png)
 
-> LUA脚本
+LUA脚本
 
 ```bash
 local current = redis.call('GET', KEYS[1])
@@ -1741,11 +1692,11 @@ public class TestLua {
 
 * RedisTemplate.execute说明
 
-![image-20230706160027980](image\image-20230706160027980.png)
+![image-20230706160027980](image/image-20230706160027980.png)
 
 **RedisTemplate.execute需要传入三个值**
 
-![image-20230706160201481](image\image-20230706160201481.png)
+![image-20230706160201481](image/image-20230706160201481.png)
 
 * **第一个参数 RedisScript script：** Lua脚本
 
@@ -1770,11 +1721,11 @@ public class TestLua {
 
 ## 第一节 持久化总体介绍
 
-> 我们知道Redis是一个内存型数据库,内存的特性是掉电或者程序退出则不保存数据,但是经过实测我们发现,Redis重启服务后,之前存储的数据仍然在,那么这就是通过持久化的方式实现的.
+我们知道Redis是一个内存型数据库,内存的特性是掉电或者程序退出则不保存数据,但是经过实测我们发现,Redis重启服务后,之前存储的数据仍然在,那么这就是通过持久化的方式实现的.
 
-![](image\图片_EnqORY6CR7.png)
+![](image/图片_EnqORY6CR7.png)
 
-> Redis 提供了2个不同形式的持久化方式。
+Redis 提供了2个不同形式的持久化方式。
 
 -   RDB（Redis DataBase）定时数据快照 默认方式
     -   RDB持久化是一种周期性将Redis数据集快照保存到磁盘的机制。它会创建一个二进制文件（以`.rdb`为扩展名），其中包含了当前数据库中的所有键值对的快照。RDB持久化有以下特点：
@@ -1796,48 +1747,48 @@ public class TestLua {
 
 ### 2.1 RDB简介
 
-> 在指定的时间间隔内将内存中的数据集快照写入磁盘,也就是行话讲的Snapshot快照，它恢复时是将快照文件直接读到内存里.
+在指定的时间间隔内将内存中的数据集快照写入磁盘,也就是行话讲的Snapshot快照，它恢复时是将快照文件直接读到内存里.
 
-![](image\图片_8uzdIbhx32.png)
+![](image/图片_8uzdIbhx32.png)
 
 ### 2.2 RDB持久化流程
 
-> 执行流程
+执行流程
 
 &#x20;   Redis会单独创建（fork）一个子进程来进行持久化，会先将数据写入到 一个临时文件中，待持久化过程都结束了，再用这个临时文件替换上次持久化好的文件。 整个过程中，主进程是不进行任何IO操作的，这就确保了极高的性能 如果需要进行大规模数据的恢复，且对于数据恢复的完整性不是非常敏感，那RDB方式要比AOF方式更加的高效。RDB的缺点是最后一次持久化后的数据可能丢失（服务器宕机，最后一次不会缓存，正常关闭会进行缓存）。
 
-> Fork子进程
+Fork子进程
 
 -   Fork的作用是复制一个与当前进程一样的进程。新进程的所有数据（变量、环境变量、程序计数器等） 数值都和原进程一致，但是是一个全新的进程，并作为原进程的子进程
 -   在Linux程序中，fork()会产生一个和父进程完全相同的子进程，但子进程在此后多会exec系统调用，出于效率考虑，Linux中引入了“写时复制技术”
 -   一般情况父进程和子进程会共用同一段物理内存，只有进程空间的各段的内容要发生变化时，才会将父进程的内容复制一份给子进程。
 
-> RDB持计划流程图
+RDB持计划流程图
 
-![](image\图片_4Cx4ku1M0s.png)
+![](image/图片_4Cx4ku1M0s.png)
 
 ### 2.3 RDB相关配置与操作
 
-> RDB文件名配置
+RDB文件名配置
 
 -   &#x20;在redis.conf中配置文件名称，默认为dump.rdb
 
-![image-20230706162436439](image\image-20230706162436439.png)
+![image-20230706162436439](image/image-20230706162436439.png)
 
 
 
-> RDB文件位置配置
+RDB文件位置配置
 
 -   rdb文件的保存路径，也可以修改。默认为Redis启动时命令行所在的目录下.
 -   可以通过修改该配置,将RDB文件存到系统的制定目录下dir "/root/myredis/"
 
-![image-20230706162540821](image\image-20230706162540821.png)
+![image-20230706162540821](image/image-20230706162540821.png)
 
 
 
-> RDB自动执行快照策略
+RDB自动执行快照策略
 
-![image-20230706162725781](image\image-20230706162725781.png)
+![image-20230706162725781](image/image-20230706162725781.png)
 
 -   save命令临时这只快照执行策略
     - 格式：save 秒钟 写操作次数 RDB是整个内存的压缩过的Snapshot，RDB的数据结构，可以配置复合的快照触发条件， 默认是1分钟至少1万个key发生变化，或5分钟至少100个key发生变化，或1个小时至少1个key发生变化。
@@ -1864,13 +1815,13 @@ public class TestLua {
       
       注意：在`save`指令中，时间参数（如900秒）是指Redis服务器从上一次成功执行持久化操作开始计时。
 
-> shuwRDB手动执行快照命令
+shuwRDB手动执行快照命令
 
 -   save VS bgsave
     -   save ：使用主进行进行持久化指令,save时只管保存，其它不管，全部阻塞。手动保存。不建议。
     -   bgsave：Redis会在后台异步进行快照操作，快照同时还可以响应客户端请求。
         可以通过lastsave 命令获取最后一次成功执行快照的时间
-        ![](image\图片_AP4xT1NwRH.png)
+        ![](image/图片_AP4xT1NwRH.png)
     
 -   flushall命令
     
@@ -1881,33 +1832,33 @@ public class TestLua {
     
       
 
-> RDB备份异常策略
+RDB备份异常策略
 
 -   stop-writes-on-bgsave-error 配置
     -   当Redis无法写入磁盘的话，直接关掉Redis的写操作。推荐yes.
 
-![image-20230706162910097](image\image-20230706162910097.png)
+![image-20230706162910097](image/image-20230706162910097.png)
 
 
 
-> RDB 文件压缩配置
+RDB 文件压缩配置
 
 -   rdbcompression配置
     -   对于存储到磁盘中的快照，可以设置是否进行压缩存储。如果是的话，redis会采用LZF算法进行压缩。如果你不想消耗CPU来进行压缩的话，可以设置为关闭此功能。推荐yes.
-        ![image-20230706163019916](image\image-20230706163019916.png)
+        ![image-20230706163019916](image/image-20230706163019916.png)
 
 
 
-> RDB文件检查完整性配置
+RDB文件检查完整性配置
 
 -   rdbchecksum配置
     -   在存储快照后，还可以让redis使用CRC64算法来进行数据校验，但是这样做会增加大约10%的性能消耗，如果希望获取到最大的性能提升，可以关闭此功能.推荐yes.
 
-![image-20230706163056568](image\image-20230706163056568.png)
+![image-20230706163056568](image/image-20230706163056568.png)
 
 
 
-> RDB手动备份操作
+RDB手动备份操作
 
 - 查询rdb文件的目录 将 \*.rdb的文件拷贝到别的地方
 
@@ -1920,17 +1871,15 @@ public class TestLua {
     
       
 
-> RDB禁用操作
+RDB禁用操作
 
 -   修改配置文件永久禁用
 
-![](image\图片_eoQ6gox1Ee.png)
+![](image/图片_eoQ6gox1Ee.png)
 
 -   通过指令临时禁用
 
-```纯文本
 动态停止RDB：redis-cli config set save ""  save后给空值，表示禁用保存策略(不建议)
-```
 
 
 
@@ -1943,7 +1892,7 @@ public class TestLua {
 -   **节省磁盘空间**
 -   **恢复速度快**
 
-![](image\图片_EB6BePrSXM.png)
+![](image/图片_EB6BePrSXM.png)
 
 #### 2.4.2 劣势
 
@@ -1953,7 +1902,7 @@ public class TestLua {
 
 ### 2.5 RDB小总结
 
-![](image\图片_qRi1oHbjWT.png)
+![](image/图片_qRi1oHbjWT.png)
 
 
 
@@ -1973,19 +1922,19 @@ public class TestLua {
 
 （4）Redis服务重启时，会重新load加载AOF文件中的写操作达到数据恢复的目的；
 
-![](image\图片_9tVJtqcU_7.png)
+![](image/图片_9tVJtqcU_7.png)
 
 ### 3.3 AOF相关配置与操作
 
-> AOF文件名配置
+AOF文件名配置
 
 -   可以在redis.conf中配置文件名称，默认为 appendonly.aof
 
-![image-20230706163701368](image\image-20230706163701368.png)
+![image-20230706163701368](image/image-20230706163701368.png)
 
 
 
-> AOF文件位置路径
+AOF文件位置路径
 
 -   Redis6中，AOF文件的保存路径，同RDB的路径一致。
 -   Redis7有变化：
@@ -1996,20 +1945,18 @@ incr：增量文件
 
 manifest：清单文件
 
-![image-20230706164947931](image\image-20230706164947931.png)
+![image-20230706164947931](image/image-20230706164947931.png)
 
 
 
-> AOF开启-修复-恢复操作
+AOF开启-修复-恢复操作
 
-```纯文本
 AOF的备份机制和性能虽然和RDB不同, 但是备份和恢复的操作同RDB一样，都是拷贝备份文件，需要恢复时再拷贝到Redis工作目录下，启动系统即加载。
-```
 
 -   正常恢复数据
     - 修改默认的appendonly no，改为yes,开启AOF方式
     
-      ![image-20230706163851658](image\image-20230706163851658.png)
+      ![image-20230706163851658](image/image-20230706163851658.png)
     
     - 将有数据的aof文件复制一份保存到对应目录(查看目录：config get dir)
     
@@ -2028,9 +1975,9 @@ AOF的备份机制和性能虽然和RDB不同, 但是备份和恢复的操作同
     
       
 
-> AOF同步频率设置
+AOF同步频率设置
 
-![image-20230706164003278](image\image-20230706164003278.png)
+![image-20230706164003278](image/image-20230706164003278.png)
 
 -   appendfsync always
     
@@ -2045,16 +1992,14 @@ AOF的备份机制和性能虽然和RDB不同, 但是备份和恢复的操作同
     
       
 
-> AOF压缩配置
+AOF压缩配置
 
 - 什么是文件压缩 rewrite重写?
 
-  ```纯文本
   AOF采用文件追加方式，文件会越来越大为避免出现此种情况，新增了重写机制, 当AOF文件的大小超过所设定的阈值时，Redis就会启动AOF文件的内容压缩， 只保留可以恢复数据的最小指令集.可以使用命令bgrewriteaof!
-  ```
   
 
-![](image\图片_9WJIX0nPEH.png)
+![](image/图片_9WJIX0nPEH.png)
 
 效果：
 
@@ -2102,28 +2047,22 @@ AOF的备份机制和性能虽然和RDB不同, 但是备份和恢复的操作同
 
   - no-appendfsync-on-rewrite 设置重写策略
 
-    ``` 
     在 AOF 重写期间，Redis 会将新的写命令追加到新的 AOF 文件中，同时也会将这些写命令同步到磁盘（执行文件同步操作）。这样可以确保数据的持久性，但也会带来一定的性能损耗，因为磁盘同步是比较慢的操作。
     
     通过设置 no-appendfsync-on-rewrite 为 "yes"，Redis 在 AOF 重写过程中将不会执行文件同步操作。这意味着重写期间新的写命令只会追加到新的 AOF 文件中，而不会立即同步到磁盘。这样可以提高 AOF 重写的性能!但是数据安全性低!
     no-appendfsync-on-rewrite 默认情况下，该选项为 "no"，即执行文件同步操作以确保数据的持久性。数据安全,但是性能低! 
-    ```
 
 - 何时自动触发重写?
 
-  ```纯文本
   Redis会记录上次重写时的AOF大小，默认配置是当AOF文件大小是上次rewrite后大小的一倍且文件大于64M时触发,重写虽然可以节约大量磁盘空间，减少恢复时间。但是每次重写还是有一定的负担的，因此设定Redis要满足一定条件才会进行重写。
-  ```
 
   -   auto-aof-rewrite-percentage 设置重写基准值的百分比
       -   该配置选项表示 AOF 文件大小相对于上次重写后的大小的增长百分比。默认值为 100，表示当 AOF 文件的大小增长到上次重写后大小的两倍时，将触发自动 AOF 重写。
   -   auto-aof-rewrite-min-size 设置重写基准值
       -   该配置选项表示 AOF 文件的最小大小阈值。默认值为 64MB。即使 AOF 文件的增长百分比超过了 `auto-aof-rewrite-percentage` 的设定值，但如果 AOF 文件的大小仍然低于 `auto-aof-rewrite-min-size`，则不会触发自动 AOF 重写。
 
-  ```纯文本
   例如：文件达到70MB开始重写，降到50MB，下次什么时候开始重写？100MB
   系统载入时或者上次重写完毕时，Redis会记录此时AOF大小，设为base_size,如果Redis的AOF当前大小>= base_size +base_size*100% (默认)且当前大小>=64mb(默认)的情况下，Redis会对AOF进行重写。 
-  ```
 
 - 重写的流程是?
 
@@ -2133,11 +2072,11 @@ AOF的备份机制和性能虽然和RDB不同, 但是备份和恢复的操作同
   -   （4）子进程写完新的AOF文件后，向主进程发信号，父进程更新统计信息。
   -   （5）使用新的AOF文件覆盖旧的AOF文件，完成AOF重写。
 
-![](image\图片_5xlibdltGu.png)
+![](image/图片_5xlibdltGu.png)
 
 ### 3.4 AOF的优势
 
-![](image\图片_HVeT9o0cSb.png)
+![](image/图片_HVeT9o0cSb.png)
 
 -   备份机制更稳健，丢失数据概率更低。
 -   可读的日志文本，通过操作AOF稳健，可以处理误操作。
@@ -2151,11 +2090,11 @@ AOF的备份机制和性能虽然和RDB不同, 但是备份和恢复的操作同
 
 ### 3.6 AOF小总结
 
-![](image\图片_-ENRph4c9q.png)
+![](image/图片_-ENRph4c9q.png)
 
 ### 3.7 持久化方案选择
 
-> RDB和AOP用哪个好?
+RDB和AOP用哪个好?
 
 -   官方推荐两个都启用。
 -   如果对数据不敏感，可以选单独用RDB。
@@ -2163,9 +2102,9 @@ AOF的备份机制和性能虽然和RDB不同, 但是备份和恢复的操作同
 -   如果只是做纯内存缓存，可以都不用。
 -   AOF和RDB如果同时开启,系统默认取AOF中的持久化数据
 
-> 官网建议
+官网建议
 
-![](image\图片_DPRWQaWIxV.png)
+![](image/图片_DPRWQaWIxV.png)
 
 - RDB持久化方式能够在指定的时间间隔能对你的数据进行快照存储
 
@@ -2204,7 +2143,7 @@ AOF的备份机制和性能虽然和RDB不同, 但是备份和恢复的操作同
 
 ## 第一节 什么是主从复制
 
-> 主机数据更新后根据配置和策略， 自动同步到备机的master/slaver机制，Master以写为主，Slave以读为主
+主机数据更新后根据配置和策略， 自动同步到备机的master/slaver机制，Master以写为主，Slave以读为主
 
 
 
@@ -2213,7 +2152,7 @@ AOF的备份机制和性能虽然和RDB不同, 但是备份和恢复的操作同
 -   读写分离，性能扩展
 -   容灾快速恢复
 
-![](image\图片_ouTt3xfpGK.png)
+![](image/图片_ouTt3xfpGK.png)
 
 
 
@@ -2247,20 +2186,20 @@ AOF的备份机制和性能虽然和RDB不同, 但是备份和恢复的操作同
 
   关闭aof功能
   
-  ![image-20230706184344365](image\image-20230706184344365.png)
+  ![image-20230706184344365](image/image-20230706184344365.png)
   
-  ```纯文本
+  ```text
   include /root/myredis/redis.conf
   pidfile /var/run/redis_6379.pid
   port 6379
   dbfilename dump6379.rdb
   ```
   
-  ![](image\图片_3F9OYl-6g2.png)
+  ![](image/图片_3F9OYl-6g2.png)
   
   -   含义介绍
   
-  ```纯文本
+  ```text
   include /root/myredis/redis.conf # 引入共同的配置
   pidfile /var/run/redis_6379.pid # 使用独立的进程文件
   port 6379 # 设置当前服务的端口号
@@ -2271,29 +2210,31 @@ AOF的备份机制和性能虽然和RDB不同, 但是备份和恢复的操作同
 
 - 新建redis6380.conf
 
-  ![](image\图片_oDvKOz3DIQ.png)
+  ![](image/图片_oDvKOz3DIQ.png)
 
 - 新建redis6381.conf
 
-  ![](image\图片_9MBKy-BD_t.png)
+  ![](image/图片_9MBKy-BD_t.png)
 
   -   在redis6381中多添加一个配置,设置从机的优先级，值越小，优先级越高，用于选举主机时使用。默认100
 
-  ```纯文本
-  replica-priority 10  0-100 哨兵模式下，选举的时候，有用！ 谁的值小谁优先级高！谁当主机！！
+  ```text
+  replica-priority 10
   ```
+
+  哨兵模式下，此配置用于选举时确定优先级；值越小，优先级越高，取值范围为 0–100。
 
 
 
 ### （4）启动三个服务
 
-![image-20230706185404340](image\image-20230706185404340.png)
+![image-20230706185404340](image/image-20230706185404340.png)
 
 
 
 ### （5）查看启动服务进程
 
-![image-20230706185335546](image\image-20230706185335546.png)
+![image-20230706185335546](image/image-20230706185335546.png)
 
 
 
@@ -2302,7 +2243,7 @@ AOF的备份机制和性能虽然和RDB不同, 但是备份和恢复的操作同
 * 连接redis，使用：redis-cli -p 端口号
 * 执行 info replication查看信息
 
-![image-20230706185249563](image\image-20230706185249563.png)
+![image-20230706185249563](image/image-20230706185249563.png)
 
 
 
@@ -2312,13 +2253,13 @@ AOF的备份机制和性能虽然和RDB不同, 但是备份和恢复的操作同
 
 - 在6380 和6381的机器上执行如下命令
 
-  ```纯文本
+  ```text
   slaveof 127.0.0.1 6379
   ```
 
 - 执行完毕再次查看主从配置信息
 
-  ![image-20230706185658801](image\image-20230706185658801.png)
+  ![image-20230706185658801](image/image-20230706185658801.png)
 
 
 
@@ -2328,7 +2269,7 @@ AOF的备份机制和性能虽然和RDB不同, 但是备份和恢复的操作同
 
 - 在从机上写数据报错
 
-  ![](image\图片_GQz6WElSh0.png)
+  ![](image/图片_GQz6WElSh0.png)
 
 - 主机宕机,重启即可恢复主从状态,无需其他操作
 
@@ -2346,13 +2287,13 @@ AOF的备份机制和性能虽然和RDB不同, 但是备份和恢复的操作同
 -   增量复制：Master继续将新的所有收集到的修改命令依次传给slave,完成同步
 -   但是只要是重新连接master,一次完全同步（全量复制)将被自动执行
 
-![](image\图片_ARh2hxM4BZ.png)
+![](image/图片_ARh2hxM4BZ.png)
 
 
 
 ## 第五节 主从复制三种模式
 
-> 第一种 一主二仆
+**第一种：一主二仆**
 
 -   问题1: 切入点问题,slave1、slave2是从头开始复制还是从切入点开始复制?比如从k4进来，那之前的k1,k2,k3是否也可以复制？
 -   问题2 :从机是否可以写？set可否？  【不可以】
@@ -2360,28 +2301,26 @@ AOF的备份机制和性能虽然和RDB不同, 但是备份和恢复的操作同
 -   问题4:主机又回来了后，主机新增记录，从机还能否顺利复制？ 【可以】
 -   问题5:其中一台从机down后情况如何？依照原有它能跟上大部队吗(还会自动变为从机吗?)？[可以]
 
-![](image\图片_r1ItTkr3yQ.png)
+![](image/图片_r1ItTkr3yQ.png)
 
-> 第二种 薪火相传
+第二种 薪火相传
 
-```纯文本
-上一个Slave可以是下一个slave的Master，Slave同样可以接收其他 slaves的连接和同步请求，那么该slave作为了链条中下一个的master, 可以有效减轻master的写压力,去中心化降低风险。用 slaveof  <ip><port>
+上一个 Slave 可以是下一个 Slave 的 Master；Slave 同样可以接收其他 slaves 的连接和同步请求，作为链条中下一个 master，从而减轻 master 的写压力、降低中心化风险。使用 `slaveof <ip> <port>`。
 ​中途变更转向:会清除之前的数据，重新建立拷贝最新的,风险是一旦某个slave宕机，后面的slave都没法备份,主机挂了，从机还是从机，无法写数据了
-```
 
-![](image\图片_Ph7uZJfPCr.png)
+![](image/图片_Ph7uZJfPCr.png)
 
-> 第三种 反客为主
+第三种 反客为主
 
 -   当一个master宕机后，后面的slave可以立刻升为master，其后面的slave不用做任何修改。用 slaveof no one  将从机变为主机。
 
-![](image\图片_b9dFKRgmDO.png)
+![](image/图片_b9dFKRgmDO.png)
 
 ## 第六节 哨兵模式
 
 ### 6.1 哨兵模式简介
 
-> 反客为主的自动版，能够后台监控主机是否故障，如果故障了根据投票数自动将从库转换为主库
+反客为主的自动版，能够后台监控主机是否故障；如果故障，会根据投票数自动将从库转换为主库。
 
 
 
@@ -2389,7 +2328,7 @@ AOF的备份机制和性能虽然和RDB不同, 但是备份和恢复的操作同
 
 #### （1）第一步: 设置简单的一主二仆
 
-![](image\图片_P-N3sLBZXe.png)
+![](image/图片_P-N3sLBZXe.png)
 
 
 
@@ -2419,17 +2358,15 @@ AOF的备份机制和性能虽然和RDB不同, 但是备份和恢复的操作同
 
 #### （1）主机宕机演示
 
- 	当主机宕机,会从从机中选择一个作为新的主机,根据优先级slave-properity, 原主机重启后会成为从机
+当主机宕机,会从从机中选择一个作为新的主机,根据优先级slave-properity, 原主机重启后会成为从机
 
-![image-20230706190854461](image\image-20230706190854461.png)
+![image-20230706190854461](image/image-20230706190854461.png)
 
 
 
 #### （2）复制延时
 
-```纯文本
 由于所有的写操作都是先在Master上操作，然后同步更新到Slave上，所以从Master同步到Slave机器有一定的延迟，当系统很繁忙的时候，延迟问题会更加严重，Slave机器数量的增加也会使这个问题更加严重。
-```
 
 #### （3）故障恢复
 
@@ -2443,7 +2380,7 @@ AOF的备份机制和性能虽然和RDB不同, 但是备份和恢复的操作同
 
 -   每个redis实例启动后都会随机生成一个40位的runid
 
-![](image\图片_ZAx9ym8HMa.png)
+![](image/图片_ZAx9ym8HMa.png)
 
 
 
@@ -2564,9 +2501,9 @@ public class RedisTemplateConfig {
 
 ## 9.2 什么是集群
 
-> Redis 集群实现了对Redis的水平扩容，即启动N个redis节点，将整个数据库分布存储在这N个节点中，每个节点存储总数据的1/N。
+Redis 集群实现了对Redis的水平扩容，即启动N个redis节点，将整个数据库分布存储在这N个节点中，每个节点存储总数据的1/N。
 
-> Redis 集群通过分区（partition）来提供一定程度的可用性（availability ）：即使集群中有一部分节点失效或者无法进行通讯，集群也可以继续处理命令请求。
+Redis 集群通过分区（partition）来提供一定程度的可用性（availability ）：即使集群中有一部分节点失效或者无法进行通讯，集群也可以继续处理命令请求。
 
 
 
@@ -2587,12 +2524,12 @@ public class RedisTemplateConfig {
 
 - 集群开启命令
 
-  ```text
-  redis-cli --cluster create --cluster-replicas 1 
-  --cluster create：该命令参数表明你要创建一个 Redis 集群。Redis 集群是由多个 Redis 节点组成的分布式系统，用于实现高可用性和横向扩展。通过指定 create 参数，你告诉 redis-cli 工具你想要创建一个 Redis 集群。
-  --cluster-replicas 1：该命令参数指定了每个主节点应该具有的副本数。在 Redis 集群中，每个主节点可以有若干个从节点作为其副本，用于提供数据冗余和故障转移。通过设置 --cluster-replicas 1，你告诉 redis-cli 工具每个主节点应该有一个从节点副本。
-  
+  ```bash
+  redis-cli --cluster create --cluster-replicas 1
   ```
+
+  - `--cluster create` 参数用于创建 Redis 集群。
+  - `--cluster-replicas 1` 指定每个主节点配置一个副本，用于数据冗余和故障转移。
   
 - 集群配置文件
 
@@ -2608,21 +2545,19 @@ public class RedisTemplateConfig {
   
 - 创建6379 6380 6381  6389 6390 6391 六个结点的配置文件
 
-  ```text
-  创建一个配置文件后,进行复制即可,然后再vim下,通过 :%s/6379/目标端口 来批量替换每个配置文件中的端口号
-  ```
+  创建配置文件后复制一份，然后在 Vim 中使用 `:%s/6379/目标端口` 批量替换配置文件中的端口号。
 
-  ![image-20230706200218897](image\image-20230706200218897.png)
+  ![image-20230706200218897](image/image-20230706200218897.png)
 
 
 
 ### （3）第三步,启动六个服务
 
-![image-20230706200143345](image\image-20230706200143345.png)
+![image-20230706200143345](image/image-20230706200143345.png)
 
 -   组合之前，请确保所有redis实例启动后，nodes-xxxx.conf文件都生成正常。
 
-![image-20230706200315643](image\image-20230706200315643.png)
+![image-20230706200315643](image/image-20230706200315643.png)
 
 
 
@@ -2636,19 +2571,20 @@ public class RedisTemplateConfig {
 
 - 运行如下指令
 
-  ```text
+  ```bash
   redis-cli --cluster create --cluster-replicas 1 192.168.6.131:6379 192.168.6.131:6380 192.168.6.131:6381 192.168.6.131:6382 192.168.6.131:6383 192.168.6.131:6384
-  ifconfig -> 192.168.66.100  云服务器 不能用公网ip  / 内网ip
   ```
+
+  云服务器应使用内网 IP，而不是公网 IP；可用 `ifconfig` 查看本机 IP。
 
 
   **此处不要用127.0.0.1， 请用真实IP地址    --replicas 1 采用最简单的方式配置集群，一台主机，一台从机，正好三组。**
 
-![image-20230706200816752](image\image-20230706200816752.png)
+![image-20230706200816752](image/image-20230706200816752.png)
 
 输入 yes 继续
 
-![image-20230706200954694](image\image-20230706200954694.png)
+![image-20230706200954694](image/image-20230706200954694.png)
 
 
 
@@ -2656,7 +2592,7 @@ public class RedisTemplateConfig {
 
 ### （1）集群登录方式
 
-![](image\图片_afL9Hz385B.png)
+![](image/图片_afL9Hz385B.png)
 
 -   登录指令添加 -c 代表以集群方式登录
 
@@ -2673,13 +2609,13 @@ public class RedisTemplateConfig {
   ```
 
 
-![image-20230706201216761](image\image-20230706201216761.png)
+![image-20230706201216761](image/image-20230706201216761.png)
 
 
 
 ## 9.5 集群的slots
 
-![image-20230706201426691](image\image-20230706201426691.png)
+![image-20230706201426691](image/image-20230706201426691.png)
 
 -   一个 Redis 集群包含 16384 个插槽（hash slot）， 数据库中的每个键都属于这 16384 个插槽的其中一个，
 -   集群使用公式 CRC16(key) % 16384 来计算键 key 属于哪个槽， 其中 CRC16(key) 语句用于计算键 key 的 CRC16 校验和 。
@@ -2696,7 +2632,7 @@ public class RedisTemplateConfig {
 -   redis-cli客户端提供了 –c 参数实现自动重定向。
 -   如 redis-cli -c –p 6379 登入后，再录入、查询键值对可以自动重定向。
 
-![image-20230706201647379](image\image-20230706201647379.png)
+![image-20230706201647379](image/image-20230706201647379.png)
 
 
 
@@ -2704,7 +2640,7 @@ public class RedisTemplateConfig {
 
 -   可以通过{}来定义组的概念，从而使key中{}内相同内容的键值对放到一个slot中去。
 
-![image-20230706201756159](image\image-20230706201756159.png)
+![image-20230706201756159](image/image-20230706201756159.png)
 
 
 
@@ -2714,7 +2650,7 @@ public class RedisTemplateConfig {
 -   cluster countkeysinslot slot的值 计算某个插槽中保存的key的数量
 -   CLUSTER GETKEYSINSLOT \<slot>\<count> 返回 count 个 slot 槽中的键。
 
-![image-20230706202007674](image\image-20230706202007674.png)
+![image-20230706202007674](image/image-20230706202007674.png)
 
 
 
@@ -2722,11 +2658,11 @@ public class RedisTemplateConfig {
 
 -   如果主节点下线？从节点能否自动升为主节点？注意：**15秒超时**
 
-![image-20230706202459470](image\image-20230706202459470.png)
+![image-20230706202459470](image/image-20230706202459470.png)
 
 -   主节点恢复后，主从关系会如何？主节点回来变成从机。
 
-![image-20230706202640635](image\image-20230706202640635.png)
+![image-20230706202640635](image/image-20230706202640635.png)
 
 -   如果所有某一段插槽的主从节点都宕掉，redis服务是否还能继续?
     -   redis.conf中cluster-require-full-coverage 为yes 那么 ，整个集群都挂掉
@@ -2751,7 +2687,7 @@ public class RedisTemplateConfig {
 
 ## 9.11 RedisTemplate的集群配置
 
-> 本地虚拟机可以配置集群,云服务器集群后面需要负载均衡等特殊处理暂时不可链接!
+本地虚拟机可以配置集群,云服务器集群后面需要负载均衡等特殊处理暂时不可链接!
 
 ``` yaml
 spring:
