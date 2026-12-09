@@ -130,6 +130,19 @@ module.exports = {                      //./deploy.sh
               { title: "微博客-day02", path: "/BackendEngineering/微博客-day02.md" },
               { title: "微博客-day03", path: "/BackendEngineering/微博客-day03.md" }
             ]
+          },
+          {
+            title: "尚庭公寓",
+            collapsable: true,
+            children: [
+              { title: "01-公寓租赁项目-介绍篇", path: "/BackendEngineering/01-公寓租赁项目-介绍篇.md" },
+              { title: "02-公寓租赁项目-数据库设计篇", path: "/BackendEngineering/02-公寓租赁项目-数据库设计篇.md" },
+              { title: "03-公寓租赁项目-接口定义篇", path: "/BackendEngineering/03-公寓租赁项目-接口定义篇.md" },
+              { title: "04-公寓租赁项目-开发准备篇", path: "/BackendEngineering/04-公寓租赁项目-开发准备篇.md" },
+              { title: "05-公寓租赁项目-项目搭建篇", path: "/BackendEngineering/05-公寓租赁项目-项目搭建篇.md" },
+              { title: "06-公寓租赁项目-后台管理开发篇", path: "/BackendEngineering/06-公寓租赁项目-后台管理开发篇.md" },
+              { title: "07-公寓租赁项目-移动APP实战篇", path: "/BackendEngineering/07-公寓租赁项目-移动APP实战篇.md" }
+            ]
           }
         ],
       }
