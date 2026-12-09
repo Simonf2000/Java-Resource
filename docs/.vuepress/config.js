@@ -147,7 +147,7 @@ module.exports = {                      //./deploy.sh
         ]},
       {
         title: "SpringCloud",
-        path: '/SpringCloud/day01课件.md',
+        path: '/SpringCloud/day01课件',
         collapsable: true, // 不折叠
         children: [
           { title: "Docker", path: "/SpringCloud/day01课件.md" }
