@@ -101,10 +101,6 @@ module.exports = {                      //./deploy.sh
           { title: "Spring MVC", path: "/BackendEngineering/三、Spring MVC控制层框架.md" },
           { title: "MyBatis", path: "/BackendEngineering/四、MyBatis持久层框架.md" },
           { title: "SSM整合实战", path: "/BackendEngineering/五、SSM整合实战.md" },
-          { title: "Redis", path: "/BackendEngineering/Redis.md" },
-          { title: "Git", path: "/BackendEngineering/Git.md" },
-          { title: "禅道", path: "/BackendEngineering/禅道.md" },
-          { title: "前端复习", path: "/BackendEngineering/前端复习.md" },
           {
             title: "Linux",
             collapsable: true,
@@ -119,6 +115,20 @@ module.exports = {                      //./deploy.sh
               { title: "常见Linux命令", path: "/BackendEngineering/8 第八章 常见Linux命令.md" },
               { title: "软件包管理", path: "/BackendEngineering/9 第九章 软件包管理.md" },
               { title: "服务环境搭建", path: "/BackendEngineering/10 第十章 服务环境搭建.md" }
+            ]
+          },
+          { title: "Redis", path: "/BackendEngineering/Redis.md" },
+          { title: "Git", path: "/BackendEngineering/Git.md" },
+          { title: "禅道", path: "/BackendEngineering/禅道.md" },
+          { title: "前端复习", path: "/BackendEngineering/前端复习.md" },
+          {
+            title: "微博客",
+            collapsable: true,
+            children: [
+              { title: "admin-api", path: "/BackendEngineering/admin-api.md" },
+              { title: "微博客-day01", path: "/BackendEngineering/微博客-day01.md" },
+              { title: "微博客-day02", path: "/BackendEngineering/微博客-day02.md" },
+              { title: "微博客-day03", path: "/BackendEngineering/微博客-day03.md" }
             ]
           }
         ],
