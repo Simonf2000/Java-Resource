@@ -144,6 +144,13 @@ module.exports = {                      //./deploy.sh
               { title: "07-公寓租赁项目-移动APP实战篇", path: "/BackendEngineering/07-公寓租赁项目-移动APP实战篇.md" }
             ]
           }
+        ]},
+      {
+        title: "SpringCloud",
+        path: '/SpringCloud/day01课件.md',
+        collapsable: true, // 不折叠
+        children: [
+          { title: "Docker", path: "/SpringCloud/day01课件.md" }
         ],
       }
     ], // 侧边栏配置
