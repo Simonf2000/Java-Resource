@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>第八章 常见Linux命令 | Java学习资料</title>
+    <meta name="generator" content="VuePress 1.9.7">
+    
+    <meta name="description" content="JavaSE,MySQL,Spring,MyBatis">
+    
+    <link rel="preload" href="/Java-Resource/assets/css/0.styles.d6af471c.css" as="style"><link rel="preload" href="/Java-Resource/assets/js/app.6702488f.js" as="script"><link rel="preload" href="/Java-Resource/assets/js/18.591bdd58.js" as="script"><link rel="preload" href="/Java-Resource/assets/js/1.c2c511d6.js" as="script"><link rel="preload" href="/Java-Resource/assets/js/57.4380e7a0.js" as="script"><link rel="prefetch" href="/Java-Resource/assets/js/10.346b5640.js"><link rel="prefetch" href="/Java-Resource/assets/js/11.fb1d7241.js"><link rel="prefetch" href="/Java-Resource/assets/js/12.8c6044ff.js"><link rel="prefetch" href="/Java-Resource/assets/js/13.91afdb03.js"><link rel="prefetch" href="/Java-Resource/assets/js/14.aefbd9b0.js"><link rel="prefetch" href="/Java-Resource/assets/js/15.15ab30c2.js"><link rel="prefetch" href="/Java-Resource/assets/js/16.38c6acc9.js"><link rel="prefetch" href="/Java-Resource/assets/js/17.b88f8935.js"><link rel="prefetch" href="/Java-Resource/assets/js/19.3feec082.js"><link rel="prefetch" href="/Java-Resource/assets/js/20.07a082da.js"><link rel="prefetch" href="/Java-Resource/assets/js/21.e1c6d0f0.js"><link rel="prefetch" href="/Java-Resource/assets/js/22.ed612965.js"><link rel="prefetch" href="/Java-Resource/assets/js/23.b3270dd8.js"><link rel="prefetch" href="/Java-Resource/assets/js/24.fab0ae5f.js"><link rel="prefetch" href="/Java-Resource/assets/js/25.a19d74f7.js"><link rel="prefetch" href="/Java-Resource/assets/js/26.75c07542.js"><link rel="prefetch" href="/Java-Resource/assets/js/27.c96c63f7.js"><link rel="prefetch" href="/Java-Resource/assets/js/28.b274d198.js"><link rel="prefetch" href="/Java-Resource/assets/js/29.1ba7f489.js"><link rel="prefetch" href="/Java-Resource/assets/js/3.0e98a87c.js"><link rel="prefetch" href="/Java-Resource/assets/js/30.eb5d4894.js"><link rel="prefetch" href="/Java-Resource/assets/js/31.333f285e.js"><link rel="prefetch" href="/Java-Resource/assets/js/32.0bc158dc.js"><link rel="prefetch" href="/Java-Resource/assets/js/33.01b10b83.js"><link rel="prefetch" href="/Java-Resource/assets/js/34.430ea670.js"><link rel="prefetch" href="/Java-Resource/assets/js/35.7c92e921.js"><link rel="prefetch" href="/Java-Resource/assets/js/36.1308eec8.js"><link rel="prefetch" href="/Java-Resource/assets/js/37.8d7fd8fe.js"><link rel="prefetch" href="/Java-Resource/assets/js/38.f97ddbcc.js"><link rel="prefetch" href="/Java-Resource/assets/js/39.9c3968d9.js"><link rel="prefetch" href="/Java-Resource/assets/js/4.b26a2daa.js"><link rel="prefetch" href="/Java-Resource/assets/js/40.31096c7c.js"><link rel="prefetch" href="/Java-Resource/assets/js/41.079a520c.js"><link rel="prefetch" href="/Java-Resource/assets/js/42.7287a4b1.js"><link rel="prefetch" href="/Java-Resource/assets/js/43.dd9ff987.js"><link rel="prefetch" href="/Java-Resource/assets/js/44.a2e29f89.js"><link rel="prefetch" href="/Java-Resource/assets/js/45.43c69d69.js"><link rel="prefetch" href="/Java-Resource/assets/js/46.c9aab7b9.js"><link rel="prefetch" href="/Java-Resource/assets/js/47.4f835ff6.js"><link rel="prefetch" href="/Java-Resource/assets/js/48.1dcce3f5.js"><link rel="prefetch" href="/Java-Resource/assets/js/49.ea853702.js"><link rel="prefetch" href="/Java-Resource/assets/js/5.b94d4422.js"><link rel="prefetch" href="/Java-Resource/assets/js/50.fa718659.js"><link rel="prefetch" href="/Java-Resource/assets/js/51.85113575.js"><link rel="prefetch" href="/Java-Resource/assets/js/52.b69d6ef1.js"><link rel="prefetch" href="/Java-Resource/assets/js/53.5350372c.js"><link rel="prefetch" href="/Java-Resource/assets/js/54.7fce691f.js"><link rel="prefetch" href="/Java-Resource/assets/js/55.0107b648.js"><link rel="prefetch" href="/Java-Resource/assets/js/56.fdee00d8.js"><link rel="prefetch" href="/Java-Resource/assets/js/58.5156ac33.js"><link rel="prefetch" href="/Java-Resource/assets/js/59.5f8eb397.js"><link rel="prefetch" href="/Java-Resource/assets/js/6.88cf15eb.js"><link rel="prefetch" href="/Java-Resource/assets/js/60.1f28fa34.js"><link rel="prefetch" href="/Java-Resource/assets/js/61.53b8073d.js"><link rel="prefetch" href="/Java-Resource/assets/js/62.48a89c3d.js"><link rel="prefetch" href="/Java-Resource/assets/js/63.e9d1c8e5.js"><link rel="prefetch" href="/Java-Resource/assets/js/64.655e06b6.js"><link rel="prefetch" href="/Java-Resource/assets/js/65.b92cf6c4.js"><link rel="prefetch" href="/Java-Resource/assets/js/66.856c1e22.js"><link rel="prefetch" href="/Java-Resource/assets/js/67.0e56992c.js"><link rel="prefetch" href="/Java-Resource/assets/js/68.ffdd2e46.js"><link rel="prefetch" href="/Java-Resource/assets/js/69.f14957e7.js"><link rel="prefetch" href="/Java-Resource/assets/js/7.92399308.js"><link rel="prefetch" href="/Java-Resource/assets/js/70.8981ebf4.js"><link rel="prefetch" href="/Java-Resource/assets/js/71.b7473b6e.js"><link rel="prefetch" href="/Java-Resource/assets/js/72.f589b295.js"><link rel="prefetch" href="/Java-Resource/assets/js/73.7caf9965.js"><link rel="prefetch" href="/Java-Resource/assets/js/74.0d22fe72.js"><link rel="prefetch" href="/Java-Resource/assets/js/75.d482bdd7.js"><link rel="prefetch" href="/Java-Resource/assets/js/76.e6eda281.js"><link rel="prefetch" href="/Java-Resource/assets/js/77.af9db0ae.js"><link rel="prefetch" href="/Java-Resource/assets/js/78.fe2b5d55.js"><link rel="prefetch" href="/Java-Resource/assets/js/79.d76eccc7.js"><link rel="prefetch" href="/Java-Resource/assets/js/8.eebe7fa6.js"><link rel="prefetch" href="/Java-Resource/assets/js/80.b8ebd140.js"><link rel="prefetch" href="/Java-Resource/assets/js/81.b37eed12.js"><link rel="prefetch" href="/Java-Resource/assets/js/82.40f42cf5.js"><link rel="prefetch" href="/Java-Resource/assets/js/83.331922a4.js"><link rel="prefetch" href="/Java-Resource/assets/js/84.f589a55b.js"><link rel="prefetch" href="/Java-Resource/assets/js/85.62c8e320.js"><link rel="prefetch" href="/Java-Resource/assets/js/86.94a5bf1e.js"><link rel="prefetch" href="/Java-Resource/assets/js/87.dcfd8b4a.js"><link rel="prefetch" href="/Java-Resource/assets/js/88.94e6de53.js"><link rel="prefetch" href="/Java-Resource/assets/js/89.4b0de68c.js"><link rel="prefetch" href="/Java-Resource/assets/js/9.ec1eaff5.js"><link rel="prefetch" href="/Java-Resource/assets/js/90.45ec6733.js"><link rel="prefetch" href="/Java-Resource/assets/js/91.e0018b7a.js"><link rel="prefetch" href="/Java-Resource/assets/js/92.c0fb8e19.js"><link rel="prefetch" href="/Java-Resource/assets/js/93.2f4d5e0d.js">
+    <link rel="stylesheet" href="/Java-Resource/assets/css/0.styles.d6af471c.css">
+  </head>
+  <body>
+    <div id="app" data-server-rendered="true"><div class="theme-container" data-v-7dd95ae2><div data-v-7dd95ae2><div class="password-shadow password-wrapper-out" style="display:none;" data-v-59e6cb88 data-v-7dd95ae2 data-v-7dd95ae2><h3 class="title" data-v-59e6cb88>Java学习资料</h3> <p class="description" data-v-59e6cb88>JavaSE,MySQL,Spring,MyBatis</p> <label id="box" class="inputBox" data-v-59e6cb88><input type="password" value="" data-v-59e6cb88> <span data-v-59e6cb88>Konck! Knock!</span> <button data-v-59e6cb88>OK</button></label> <div class="footer" data-v-59e6cb88><span data-v-59e6cb88><i class="iconfont reco-theme" data-v-59e6cb88></i> <a target="blank" href="https://vuepress-theme-reco.recoluan.com" data-v-59e6cb88>vuePress-theme-reco</a></span> <span data-v-59e6cb88><i class="iconfont reco-copyright" data-v-59e6cb88></i> <a data-v-59e6cb88><!---->
+          
+        <!---->
+        2026
+      </a></span></div></div> <div class="hide" data-v-7dd95ae2><header class="navbar" data-v-7dd95ae2><div class="sidebar-button"><svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" role="img" viewBox="0 0 448 512" class="icon"><path fill="currentColor" d="M436 124H12c-6.627 0-12-5.373-12-12V80c0-6.627 5.373-12 12-12h424c6.627 0 12 5.373 12 12v32c0 6.627-5.373 12-12 12zm0 160H12c-6.627 0-12-5.373-12-12v-32c0-6.627 5.373-12 12-12h424c6.627 0 12 5.373 12 12v32c0 6.627-5.373 12-12 12zm0 160H12c-6.627 0-12-5.373-12-12v-32c0-6.627 5.373-12 12-12h424c6.627 0 12 5.373 12 12v32c0 6.627-5.373 12-12 12z"></path></svg></div> <a href="/Java-Resource/" class="home-link router-link-active"><!----> <span class="site-name">Java学习资料</span></a> <div class="links"><div class="color-picker"><a class="color-button"><i class="iconfont reco-color"></i></a> <div class="color-picker-menu" style="display:none;"><div class="mode-options"><h4 class="title">Choose mode</h4> <ul class="color-mode-options"><li class="dark">dark</li><li class="auto active">auto</li><li class="light">light</li></ul></div></div></div> <div class="search-box"><i class="iconfont reco-search"></i> <input aria-label="Search" autocomplete="off" spellcheck="false" value=""> <!----></div> <nav class="nav-links can-hide"><div class="nav-item"><a href="/Java-Resource/" class="nav-link"><i class="undefined"></i>
+  首页
+</a></div><div class="nav-item"><div class="dropdown-wrapper"><a class="dropdown-title"><span class="title"><i class="undefined"></i>
+      simonf 博客
+    </span> <span class="arrow right"></span></a> <ul class="nav-dropdown" style="display:none;"><li class="dropdown-item"><!----> <a href="https://simonf.cn/" target="_blank" rel="noopener noreferrer" class="nav-link external"><i class="undefined"></i>
+  blog
+  <span><svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false" x="0px" y="0px" viewBox="0 0 100 100" width="15" height="15" class="icon outbound"><path fill="currentColor" d="M18.8,85.1h56l0,0c2.2,0,4-1.8,4-4v-32h-8v28h-48v-48h28v-8h-32l0,0c-2.2,0-4,1.8-4,4v56C14.8,83.3,16.6,85.1,18.8,85.1z"></path> <polygon fill="currentColor" points="45.7,48.7 51.3,54.3 77.2,28.5 77.2,37.2 85.2,37.2 85.2,14.9 62.8,14.9 62.8,22.9 71.5,22.9"></polygon></svg> <span class="sr-only">(opens new window)</span></span></a></li></ul></div></div> <!----></nav></div></header> <div class="sidebar-mask" data-v-7dd95ae2></div> <aside class="sidebar" data-v-7dd95ae2><div class="personal-info-wrapper" data-v-1fad0c41 data-v-7dd95ae2><!----> <!----> <div class="num" data-v-1fad0c41><div data-v-1fad0c41><h3 data-v-1fad0c41>82</h3> <h6 data-v-1fad0c41>文章</h6></div> <div data-v-1fad0c41><h3 data-v-1fad0c41>0</h3> <h6 data-v-1fad0c41>标签</h6></div></div> <ul class="social-links" data-v-1fad0c41></ul> <hr data-v-1fad0c41></div> <nav class="nav-links"><div class="nav-item"><a href="/Java-Resource/" class="nav-link"><i class="undefined"></i>
+  首页
+</a></div><div class="nav-item"><div class="dropdown-wrapper"><a class="dropdown-title"><span class="title"><i class="undefined"></i>
+      simonf 博客
+    </span> <span class="arrow right"></span></a> <ul class="nav-dropdown" style="display:none;"><li class="dropdown-item"><!----> <a href="https://simonf.cn/" target="_blank" rel="noopener noreferrer" class="nav-link external"><i class="undefined"></i>
+  blog
+  <span><svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false" x="0px" y="0px" viewBox="0 0 100 100" width="15" height="15" class="icon outbound"><path fill="currentColor" d="M18.8,85.1h56l0,0c2.2,0,4-1.8,4-4v-32h-8v28h-48v-48h28v-8h-32l0,0c-2.2,0-4,1.8-4,4v56C14.8,83.3,16.6,85.1,18.8,85.1z"></path> <polygon fill="currentColor" points="45.7,48.7 51.3,54.3 77.2,28.5 77.2,37.2 85.2,37.2 85.2,14.9 62.8,14.9 62.8,22.9 71.5,22.9"></polygon></svg> <span class="sr-only">(opens new window)</span></span></a></li></ul></div></div> <!----></nav> <ul class="sidebar-links"><li><section class="sidebar-group collapsable depth-0"><a href="/Java-Resource/JavaSE/安装笔记" class="sidebar-heading clickable open"><span>JavaSE</span> <span class="arrow down"></span></a> <ul class="sidebar-links sidebar-group-items"><li><a href="/Java-Resource/JavaSE/安装笔记.html" class="sidebar-link">安装笔记</a></li><li><a href="/Java-Resource/JavaSE/JDK的下载、安装与配置.html" class="sidebar-link">JDK的下载、安装与配置</a></li><li><a href="/Java-Resource/JavaSE/Java程序编译运行常见问题.html" class="sidebar-link">Java程序编译运行常见问题</a></li><li><a href="/Java-Resource/JavaSE/尚硅谷_李金辉_JavaSE_第1章 Java概述.html" class="sidebar-link">Java概述</a></li><li><a href="/Java-Resource/JavaSE/尚硅谷_李金辉_JavaSE_第2章 Java基础语法.html" class="sidebar-link">Java基础语法</a></li><li><a href="/Java-Resource/JavaSE/流程控制.html" class="sidebar-link">流程控制</a></li><li><a href="/Java-Resource/JavaSE/尚硅谷_李金辉_第四章 数组.html" class="sidebar-link">数组</a></li><li><a href="/Java-Resource/JavaSE/尚硅谷_李金辉_第五章 方法.html" class="sidebar-link">方法</a></li><li><a href="/Java-Resource/JavaSE/尚硅谷_李金辉_JavaSE_第6章 面向对象基础（上）.html" class="sidebar-link">面向对象基础（上）</a></li><li><a href="/Java-Resource/JavaSE/尚硅谷_李金辉_JavaSE_第7章 面向对象基础（中）.html" class="sidebar-link">面向对象基础（中）</a></li><li><a href="/Java-Resource/JavaSE/尚硅谷_李金辉_JavaSE_第8章 面向对象基础（下）.html" class="sidebar-link">面向对象基础（下）</a></li><li><a href="/Java-Resource/JavaSE/尚硅谷_李金辉_JavaSE_第8章 异常.html" class="sidebar-link">异常</a></li><li><a href="/Java-Resource/JavaSE/尚硅谷_李金辉_JavaSE_第11章 集合.html" class="sidebar-link">集合</a></li><li><a href="/Java-Resource/JavaSE/尚硅谷_李金辉_JavaSE_第12章 泛型.html" class="sidebar-link">泛型</a></li><li><a href="/Java-Resource/JavaSE/尚硅谷_李金辉_JavaSE_第13章 File类与IO流.html" class="sidebar-link">File类与IO流</a></li><li><a href="/Java-Resource/JavaSE/尚硅谷_李金辉_JavaSE_第14章 多线程.html" class="sidebar-link">多线程</a></li><li><a href="/Java-Resource/JavaSE/尚硅谷-李金辉-JavaSE-第15章 网络编程.html" class="sidebar-link">网络编程</a></li><li><a href="/Java-Resource/JavaSE/尚硅谷-李金辉-JavaSE-第16章 反射（Reflect）.html" class="sidebar-link">反射</a></li><li><a href="/Java-Resource/JavaSE/类的加载器.html" class="sidebar-link">类的加载器</a></li><li><a href="/Java-Resource/JavaSE/尚硅谷-李金辉-JavaSE-第17章 JDK新特性.html" class="sidebar-link">JDK新特性</a></li><li><a href="/Java-Resource/JavaSE/JavaSE复习笔记.html" class="sidebar-link">JavaSE复习</a></li></ul></section></li><li><section class="sidebar-group collapsable depth-0"><a href="/Java-Resource/MySQL/尚硅谷_柴林燕_MySQL8_可视化工具Navicat的使用" class="sidebar-heading clickable"><span>MySQL</span> <span class="arrow right"></span></a> <!----></section></li><li><section class="sidebar-group collapsable depth-0"><a href="/Java-Resource/JavaEE/day01_jdbc" class="sidebar-heading clickable"><span>JavaEE</span> <span class="arrow right"></span></a> <!----></section></li><li><section class="sidebar-group collapsable depth-0"><a href="/Java-Resource/BackendEngineering/一、Maven依赖管理项目构建工具" class="sidebar-heading clickable"><span>BackendEngineering</span> <span class="arrow right"></span></a> <!----></section></li><li><section class="sidebar-group collapsable depth-0"><a href="/Java-Resource/SpringCloud/day01课件" class="sidebar-heading clickable"><span>SpringCloud</span> <span class="arrow right"></span></a> <!----></section></li></ul> </aside> <div class="password-shadow password-wrapper-in" style="display:none;" data-v-59e6cb88 data-v-7dd95ae2><h3 class="title" data-v-59e6cb88></h3> <!----> <label id="box" class="inputBox" data-v-59e6cb88><input type="password" value="" data-v-59e6cb88> <span data-v-59e6cb88>Konck! Knock!</span> <button data-v-59e6cb88>OK</button></label> <div class="footer" data-v-59e6cb88><span data-v-59e6cb88><i class="iconfont reco-theme" data-v-59e6cb88></i> <a target="blank" href="https://vuepress-theme-reco.recoluan.com" data-v-59e6cb88>vuePress-theme-reco</a></span> <span data-v-59e6cb88><i class="iconfont reco-copyright" data-v-59e6cb88></i> <a data-v-59e6cb88><!---->
+          
+        <!---->
+        2026
+      </a></span></div></div> <div data-v-7dd95ae2><div data-v-7dd95ae2><main class="page" style="padding-right:0;"><section style="display:;"><div class="page-title"><h1 class="title">第八章 常见Linux命令</h1> <div data-v-8a445198><!----> <!----> <!----> <!----></div></div> <div class="theme-reco-content content__default"><h1 id="第八章-常见linux命令"><a href="#第八章-常见linux命令" class="header-anchor">#</a> 第八章 常见Linux命令</h1> <h2 id="学习目标"><a href="#学习目标" class="header-anchor">#</a> 学习目标</h2> <p>1 熟练文件目录类命令</p> <p>2 熟悉用户管理命令</p> <p>3 熟悉组管理命令</p> <p>4 熟练文件权限命令</p> <p>5 熟悉搜索查找类命令</p> <p>6 熟练压缩和解压缩命令</p> <p>7 熟练进程线程类命令</p> <p>8 了解磁盘分区类命令</p> <h2 id="第一节-文件目录类命令"><a href="#第一节-文件目录类命令" class="header-anchor">#</a> 第一节 文件目录类命令</h2> <h3 id="_1-pwd打印当前目录的绝对路径"><a href="#_1-pwd打印当前目录的绝对路径" class="header-anchor">#</a> （1）pwd打印当前目录的绝对路径</h3> <p>(print working directory )</p> <ul><li><p>基本语法</p> <ul><li>pwd    （功能描述：显示当前工作目录的绝对路径）</li></ul></li> <li><p>案例实操</p> <ul><li>显示当前工作目录的绝对路径</li></ul> <div class="language-纯文本 extra-class"><pre class="language-text"><code>[root@hadoop101 ~]# pwd
+/root
+</code></pre></div></li></ul> <h3 id="_2-ls-list-列出目录内容"><a href="#_2-ls-list-列出目录内容" class="header-anchor">#</a> （2）ls(list) 列出目录内容</h3> <ul><li><p>基本语法</p> <ul><li>ls [选项] [目录或是文件]</li></ul></li> <li><p>选项说明</p> <table><thead><tr><th>选项</th> <th>功能</th></tr></thead> <tbody><tr><td>-a</td> <td>全部的文件，连同隐藏档( 开头为 . 的文件) 一起列出来(常用)</td></tr> <tr><td>-l</td> <td>长数据串列出，包含文件的属性与权限等等数据；(常用)</td></tr></tbody></table></li> <li><p>显示说明</p> <p>每行列出的信息依次是： 文件类型与权限 链接数 文件属主 文件属组 文件大小用byte来表示 建立或最近修改的时间 名字 </p></li> <li><p>实操案例</p> <ul><li>查看当前目录的所有内容信息</li></ul> <div class="language-纯文本 extra-class"><pre class="language-text"><code>[atguigu@hadoop101 ~]$ ls -al
+总用量 44
+drwx------. 5 atguigu atguigu 4096 5月  27 15:15 .
+drwxr-xr-x. 3 root    root    4096 5月  27 14:03 ..
+drwxrwxrwx. 2 root    root    4096 5月  27 14:14 hello
+-rwxrw-r--. 1 atguigu atguigu   34 5月  27 14:20 test.txt
+</code></pre></div></li></ul> <h3 id="_3-cd-change-directory-切换路径"><a href="#_3-cd-change-directory-切换路径" class="header-anchor">#</a> （3）cd(Change Directory)切换路径</h3> <ul><li><p>基本语法</p> <ul><li>cd [参数]</li></ul></li> <li><p>参数说明</p> <table><thead><tr><th>参数</th> <th>功能</th></tr></thead> <tbody><tr><td>cd 绝对路径</td> <td>**切换路径 ** /开头</td></tr> <tr><td>cd 相对路径</td> <td><strong>切换路径</strong>  ./ ./可以省略</td></tr> <tr><td>cd ~或者cd</td> <td>回到自己的家目录</td></tr> <tr><td>cd -</td> <td>回到上一次所在目录</td></tr> <tr><td>cd ..</td> <td>回到当前目录的上一级目录</td></tr> <tr><td>cd -P</td> <td>跳转到实际物理路径，而非快捷方式路径</td></tr> <tr><td>cd /</td> <td>回到系统根目录</td></tr></tbody></table></li> <li><p>实操案例</p> <ul><li>使用绝对路径切换到root目录</li></ul> <div class="language-text extra-class"><pre class="language-text"><code>[root@hadoop101 ~]# cd /root/
+</code></pre></div><ul><li>使用相对路径切换到“公共的”目录</li></ul> <div class="language-text extra-class"><pre class="language-text"><code>[root@hadoop101 ~]# cd 公共的/
+</code></pre></div><ul><li>表示回到自己的家目录，亦即是 /root 这个目录</li></ul> <div class="language-text extra-class"><pre class="language-text"><code>[root@hadoop101 公共的]# cd ~
+</code></pre></div><ul><li>cd- 回到上一次所在目录</li></ul> <div class="language-text extra-class"><pre class="language-text"><code>[root@hadoop101 ~]# cd -
+</code></pre></div><ul><li>表示回到当前目录的上一级目录，亦即是 “/root/公共的”的上一级目录的意思；</li></ul> <div class="language-text extra-class"><pre class="language-text"><code>[root@hadoop101 公共的]# cd ..
+</code></pre></div></li></ul> <h3 id="_4-mkdir-make-directory-建立目录"><a href="#_4-mkdir-make-directory-建立目录" class="header-anchor">#</a> （4）mkdir(Make directory) 建立目录</h3> <ul><li><p>基本语法</p> <ul><li>mkdir [选项] 要创建的目录</li></ul></li> <li><p>选项说明</p> <table><thead><tr><th>选项</th> <th>功能</th></tr></thead> <tbody><tr><td>-p</td> <td>创建多层目录[未存在]</td></tr></tbody></table></li> <li><p>实操案例</p> <ul><li>创建一个目录</li></ul> <div class="language-text extra-class"><pre class="language-text"><code>[root@hadoop101 ~]# mkdir xiyou
+
+[root@hadoop101 ~]# mkdir xiyou/mingjie
+</code></pre></div><ul><li>创建一个多级目录</li></ul> <div class="language-text extra-class"><pre class="language-text"><code>[root@hadoop101 ~]# mkdir -p xiyou/dssz/meihouwang
+</code></pre></div></li></ul> <h3 id="_5-rmdir-remove-directory-删除目录"><a href="#_5-rmdir-remove-directory-删除目录" class="header-anchor">#</a> （5）rmdir(Remove directory) 删除目录</h3> <ul><li><p>基本语法</p> <ul><li>rmdir 要删除的【<strong>空目录</strong>】</li></ul></li> <li><p>实操案例</p> <ul><li>删除一个空的文件夹</li></ul> <div class="language-text extra-class"><pre class="language-text"><code>[root@hadoop101 ~]# rmdir xiyou/dssz/meihouwang
+</code></pre></div></li></ul> <h3 id="_6-touch-创建空文件"><a href="#_6-touch-创建空文件" class="header-anchor">#</a> （6）touch 创建空文件</h3> <ul><li><p>基本语法</p> <ul><li>touch 文件名称</li></ul></li> <li><p>实操案例</p> <div class="language-纯文本 extra-class"><pre class="language-text"><code>[root@hadoop101 ~]# touch xiyou/dssz/sunwukong.txt
+</code></pre></div></li> <li><p>注意事项</p> <p>vim也可以创建文件,vim atguigu.txt 进入编辑模式,然后输入内容保存退出即可,但是如果不输出内容直接空文件下退出,则不会创建文件</p></li></ul> <h3 id="_7-cp-复制文件或目录"><a href="#_7-cp-复制文件或目录" class="header-anchor">#</a> （7）cp 复制文件或目录</h3> <ul><li><p>基本语法</p> <ul><li>cp [选项] source dest             （功能描述：复制source文件到dest）</li></ul></li> <li><p>选项说明</p> <table><thead><tr><th>选项</th> <th>功能</th></tr></thead> <tbody><tr><td>-r</td> <td>递归复制整个文件夹</td></tr></tbody></table></li> <li><p>参数说明</p> <table><thead><tr><th>参数</th> <th>功能</th></tr></thead> <tbody><tr><td>source</td> <td>源文件</td></tr> <tr><td>dest</td> <td>目标文件</td></tr></tbody></table></li> <li><p>实操案例</p> <ul><li>复制文件</li></ul> <div class="language-text extra-class"><pre class="language-text"><code>[root@hadoop101 ~]# cp xiyou/dssz/suwukong.txt xiyou/mingjie/
+</code></pre></div><ul><li>递归复制整个文件夹</li></ul> <div class="language-text extra-class"><pre class="language-text"><code>[root@hadoop101 ~]# cp -r a/b/ ./
+</code></pre></div></li></ul> <h3 id="_8-rm移除文件或者目录"><a href="#_8-rm移除文件或者目录" class="header-anchor">#</a> （8）rm移除文件或者目录</h3> <ul><li><p>基本语法</p> <ul><li>rm [选项] deleteFile</li></ul></li> <li><p>选项说明</p> <table><thead><tr><th>选项</th> <th>功能</th></tr></thead> <tbody><tr><td>-r</td> <td>递归删除目录所有内容</td></tr> <tr><td>-f</td> <td>强制删除,不提示用户进行确认</td></tr> <tr><td>-v</td> <td>显示指令的详细执行过程</td></tr></tbody></table></li> <li><p>实操案例</p> <ul><li>删除目录中的内容</li></ul> <div class="language-text extra-class"><pre class="language-text"><code>[root@hadoop101 ~]# rm xiyou/mingjie/sunwukong.txt
+</code></pre></div><ul><li>递归删除目录中所有内容</li></ul> <div class="language-text extra-class"><pre class="language-text"><code>[root@hadoop101 ~]# rm -rf  dssz/
+</code></pre></div></li></ul> <h3 id="_9-mv移动文件与目录或重命名"><a href="#_9-mv移动文件与目录或重命名" class="header-anchor">#</a> （9）mv移动文件与目录或重命名</h3> <ul><li><p>基本语法</p> <ul><li>重命名 </li></ul> <div class="language-纯文本 extra-class"><pre class="language-text"><code>mv oldNameFile newNameFile
+</code></pre></div><ul><li>移动文件 </li></ul> <div class="language-纯文本 extra-class"><pre class="language-text"><code>mv /temp/movefile /targetFolder
+</code></pre></div></li> <li><p>实操案例</p> <ul><li>重命名</li></ul> <div class="language-纯文本 extra-class"><pre class="language-text"><code>[root@hadoop101 ~]# mv xiyou/dssz/suwukong.txt xiyou/dssz/houge.txt
+</code></pre></div><ul><li>移动文件</li></ul> <div class="language-纯文本 extra-class"><pre class="language-text"><code>[root@hadoop101 ~]# mv xiyou/dssz/houge.txt ./
+</code></pre></div></li></ul> <h3 id="_10-cat查看文件内容"><a href="#_10-cat查看文件内容" class="header-anchor">#</a> （10）cat查看文件内容</h3> <ul><li><p>基本语法</p> <ul><li>cat  [选项] 文件     查看文件内容,从第一行开始显示</li></ul></li> <li><p>选项说明</p> <table><thead><tr><th>选项</th> <th>功能描述</th></tr></thead> <tbody><tr><td>- n</td> <td>显示所有行的行号,包括空行</td></tr></tbody></table></li> <li><p>经验技巧</p> <div class="language-纯文本 extra-class"><pre class="language-text"><code>一般查看比较小的文件,一屏幕能显示全的
+</code></pre></div></li> <li><p>实操案例</p> <ul><li>查看文件内容并显示行号</li></ul> <div class="language-纯文本 extra-class"><pre class="language-text"><code>[atguigu@hadoop101 ~]$ cat -n houge.txt 
+</code></pre></div></li></ul> <h3 id="_11-more-文件分屏查看器"><a href="#_11-more-文件分屏查看器" class="header-anchor">#</a> （11）more 文件分屏查看器</h3> <ul><li><p>基本语法</p> <div class="language-纯文本 extra-class"><pre class="language-text"><code> more 要查看的文件
+</code></pre></div><div class="language-纯文本 extra-class"><pre class="language-text"><code>more指令是一个基于VI编辑器的文本过滤器，它以全屏幕的方式按页显示文本文件的内容。more指令中内置了若干快捷键，详见操作说明。
+</code></pre></div></li> <li><p>操作说明</p> <table><thead><tr><th>操作</th> <th>功能说明</th></tr></thead> <tbody><tr><td>空白键 (space)</td> <td>代表向下翻一页；</td></tr> <tr><td>Enter</td> <td>代表向下翻『一行』；</td></tr> <tr><td>q</td> <td>代表立刻离开 more ，不再显示该文件内容。</td></tr> <tr><td>Ctrl+F</td> <td>向下滚动一屏</td></tr> <tr><td>Ctrl+B</td> <td>返回上一屏</td></tr> <tr><td>=</td> <td>输出当前行的行号</td></tr> <tr><td>:f</td> <td>输出文件名和当前行的行号</td></tr></tbody></table></li> <li><p>实操案例</p> <ul><li>（1）采用more查看文件</li></ul> <div class="language-纯文本 extra-class"><pre class="language-text"><code>[root@hadoop101 ~]# more smartd.conf
+</code></pre></div></li></ul> <h3 id="_12-less-分屏显示文件内容"><a href="#_12-less-分屏显示文件内容" class="header-anchor">#</a> （12）less 分屏显示文件内容</h3> <ul><li><p>基本语法</p> <div class="language-纯文本 extra-class"><pre class="language-text"><code>less指令用来分屏查看文件内容，它的功能与more指令类似，但是比more指令更加强大，支持各种显示终端。less指令在显示文件内容时，并不是一次将整个文件加载之后才显示，而是根据显示需要加载内容，对于显示大型文件具有较高的效率。
+
+less 要查看的文件
+</code></pre></div></li> <li><p>操作说明</p> <table><thead><tr><th>操作</th> <th>功能说明</th></tr></thead> <tbody><tr><td>空白键</td> <td>向下翻动一页；</td></tr> <tr><td>[pagedown]</td> <td>向下翻动一页</td></tr> <tr><td>[pageup]</td> <td>向上翻动一页；</td></tr> <tr><td>/字串</td> <td>向下搜寻『字串』的功能；n：向下查找；N：向上查找；</td></tr> <tr><td>?字串</td> <td>向上搜寻『字串』的功能；n：向上查找；N：向下查找；</td></tr> <tr><td>q</td> <td>离开 less 这个程序；</td></tr></tbody></table></li> <li><p>实操案例</p> <ul><li>（1）采用less查看文件</li></ul> <div class="language-纯文本 extra-class"><pre class="language-text"><code>[root@hadoop101 ~]# less smartd.conf
+</code></pre></div></li></ul> <h3 id="_13-head显示文件头部内容"><a href="#_13-head显示文件头部内容" class="header-anchor">#</a> （13）head显示文件头部内容</h3> <ul><li><p>基本语法</p> <div class="language-纯文本 extra-class"><pre class="language-text"><code>head用于显示文件的开头部分内容，默认情况下head指令显示文件的前10行内容。
+
+head 文件      （功能描述：查看文件头10行内容）
+head -n 5 文件   （功能描述：查看文件头5行内容，5可以是任意行数）
+</code></pre></div></li> <li><p>选项说明</p> <table><thead><tr><th>选项</th> <th>功能</th></tr></thead> <tbody><tr><td>-n &lt;行数&gt;</td> <td>指定显示头部内容的行数</td></tr></tbody></table></li> <li><p>实操案例</p> <ul><li>（1）查看文件的头2行</li></ul> <div class="language-纯文本 extra-class"><pre class="language-text"><code>[root@hadoop101 ~]# head -n 2 smartd.conf
+</code></pre></div></li></ul> <h3 id="_14-tail-输出文件尾部内容"><a href="#_14-tail-输出文件尾部内容" class="header-anchor">#</a> （14）tail 输出文件尾部内容</h3> <ul><li><p>基本语法</p> <div class="language-纯文本 extra-class"><pre class="language-text"><code>tail用于输出文件中尾部的内容，默认情况下tail指令显示文件的后10行内容。
+（1）tail 文件          （功能描述：查看文件后10行内容）
+（2）tail -n 5 文件     （功能描述：查看文件后5行内容，5可以是任意行数）
+（3）tail -f 文件      （功能描述：实时追踪该文档的所有更新）
+</code></pre></div></li> <li><p>选项说明</p> <table><thead><tr><th>选项</th> <th>功能</th></tr></thead> <tbody><tr><td>-n&lt;行数&gt;</td> <td>输出文件尾部n行内容</td></tr> <tr><td>-f</td> <td>显示文件最新追加的内容，监视文件变化</td></tr></tbody></table></li> <li><p>实操案例</p> <ul><li>（1）查看文件头1行内容</li></ul> <div class="language-纯文本 extra-class"><pre class="language-text"><code>[root@hadoop101 ~]# tail -n 1 smartd.conf 
+</code></pre></div><ul><li>（2）实时追踪该档的所有更新</li></ul> <div class="language-纯文本 extra-class"><pre class="language-text"><code>[root@hadoop101 ~]# tail -f houge.txt
+</code></pre></div></li></ul> <h3 id="_15-echo-打印信息"><a href="#_15-echo-打印信息" class="header-anchor">#</a> （15）echo 打印信息</h3> <ul><li><p>基本语法</p> <div class="language-纯文本 extra-class"><pre class="language-text"><code> echo输出内容到控制台  == System.out.println();
+ 
+ echo [选项] [输出内容]
+</code></pre></div></li> <li><p>选项说明</p> <table><thead><tr><th>选项</th> <th>功能</th></tr></thead> <tbody><tr><td>-e</td> <td>支持反斜线控制的字符转换</td></tr></tbody></table> <table><thead><tr><th>控制字符</th> <th>作用</th></tr></thead> <tbody><tr><td>\\</td> <td>输出\本身</td></tr> <tr><td>\n</td> <td>换行符</td></tr> <tr><td>\t</td> <td>制表符，也就是Tab键</td></tr></tbody></table></li> <li><p>实操案例</p> <ul><li>(1) 打印文字信息</li></ul> <div class="language-纯文本 extra-class"><pre class="language-text"><code>[atguigu@hadoop101 ~]$ echo &quot;hello\tworld&quot;
+hello\tworld
+[atguigu@hadoop101 ~]$ echo -e &quot;hello\tworld&quot;
+hello   world
+</code></pre></div><ul><li>(2) 打印环境变量</li></ul> <div class="language-纯文本 extra-class"><pre class="language-text"><code>[atguigu@hadoop101 ~]$ echo $PATH
+</code></pre></div></li></ul> <h3 id="_16-覆盖和-追加"><a href="#_16-覆盖和-追加" class="header-anchor">#</a> （16）&gt; 覆盖和&gt;&gt;追加</h3> <ul><li><p>基本语法</p> <div class="language-纯文本 extra-class"><pre class="language-text"><code>（1）ll &gt;文件       （功能描述：列表的内容写入文件a.txt中（**覆盖写**））
+（2）ll &gt;&gt;文件      （功能描述：列表的内容**追加**到文件aa.txt的末尾）
+（3）cat 文件1 &gt; 文件2 （功能描述：将文件1的内容覆盖到文件2）
+（4）echo “内容” &gt;&gt; 文件
+</code></pre></div></li> <li><p>实操案例</p> <ul><li>（1）将ls查看信息写入到文件中</li></ul> <div class="language-纯文本 extra-class"><pre class="language-text"><code>[root@hadoop101 ~]# ls -l&gt;houge.txt
+</code></pre></div><ul><li>（2）将ls查看信息追加到文件中</li></ul> <div class="language-纯文本 extra-class"><pre class="language-text"><code>[root@hadoop101 ~]# ls -l&gt;&gt;houge.txt
+</code></pre></div><ul><li>（3）采用echo将hello单词追加到文件中</li></ul> <div class="language-纯文本 extra-class"><pre class="language-text"><code>[root@hadoop101 ~]# echo hello&gt;&gt;houge.txt
+</code></pre></div></li></ul> <h3 id="_17-ln创建链接和软连接"><a href="#_17-ln创建链接和软连接" class="header-anchor">#</a> （17）ln创建链接和软连接</h3> <ul><li><p>基本语法</p> <div class="language-纯文本 extra-class"><pre class="language-text"><code>链接表示目标资源的另外的访问方式,表示一种路径
+软链接也称为符号链接，类似于windows里的快捷方式，有自己的数据块，主要存放了链接其他文件的路径。
+ln [-s] [原文件或目录] [链接名]       （功能描述：给原文件创建一个链接）
+</code></pre></div></li> <li><p>选项说明</p> <table><thead><tr><th>选项</th> <th>功能</th></tr></thead> <tbody><tr><td>-s</td> <td>创建的链接为 软连接</td></tr></tbody></table></li> <li><p>经验技巧</p> <div class="language-纯文本 extra-class"><pre class="language-text"><code>删除软链接： rm -rf 软链接名，而不是rm -rf 软链接名/
+查询：通过ll就可以查看，列表属性第1位是l，尾部会有位置指向。
+</code></pre></div></li> <li><p>实操案例</p> <ul><li>（1）创建软连接</li></ul> <div class="language-纯文本 extra-class"><pre class="language-text"><code>[root@hadoop101 ~]# mv houge.txt xiyou/dssz/
+[root@hadoop101 ~]# ln -s xiyou/dssz/houge.txt houzi
+[root@hadoop101 ~]# ll
+lrwxrwxrwx. 1 root  root   20 6月 17 12:56 houzi -&gt; xiyou/dssz/houge.txt
+</code></pre></div><ul><li>（2）删除软连接</li></ul> <div class="language-纯文本 extra-class"><pre class="language-text"><code>[root@hadoop101 ~]# rm -rf houzi
+</code></pre></div><ul><li>（3）进入软连接实际物理路径</li></ul> <div class="language-纯文本 extra-class"><pre class="language-text"><code>[root@hadoop101 ~]# ln -s xiyou/dssz/ ./dssz
+[root@hadoop101 ~]# cd -P dssz/
+</code></pre></div></li></ul> <h3 id="_18-history查看历史命令"><a href="#_18-history查看历史命令" class="header-anchor">#</a> （18）history查看历史命令</h3> <ul><li><p>基本语法</p> <div class="language-纯文本 extra-class"><pre class="language-text"><code> history                    （功能描述：查看已经执行过历史命令）
+</code></pre></div></li> <li><p>实操案例</p> <ul><li>（1）查看已经执行过的历史命令</li></ul> <div class="language-纯文本 extra-class"><pre class="language-text"><code>[root@hadoop101 test1]# history
+</code></pre></div><ul><li>(2)   /root/.bash_history文件中也是历史命令</li></ul> <div class="language-纯文本 extra-class"><pre class="language-text"><code>
+</code></pre></div></li></ul> <h2 id="第二节-用户管理命令"><a href="#第二节-用户管理命令" class="header-anchor">#</a> 第二节 用户管理命令</h2> <blockquote><p>useradd添加新用户</p></blockquote> <ul><li><p>基本语法</p> <div class="language-纯文本 extra-class"><pre class="language-text"><code>useradd 用户名                （功能描述：添加新用户）
+​useradd -g 组名 用户名         （功能描述：添加新用户到某个组）
+</code></pre></div></li> <li><p>实操案例</p> <ul><li>（1）添加一个用户</li></ul> <div class="language-纯文本 extra-class"><pre class="language-text"><code>[root@hadoop101 ~]# useradd tangseng
+[root@hadoop101 ~]#ll /home/
+</code></pre></div></li></ul> <blockquote><p>passwd设置用户密码</p></blockquote> <ul><li><p>基本语法</p> <div class="language-纯文本 extra-class"><pre class="language-text"><code>passwd 用户名   （功能描述：设置用户密码）
+</code></pre></div></li> <li><p>实操案例</p> <ul><li>（1）设置用户的密码</li></ul> <div class="language-纯文本 extra-class"><pre class="language-text"><code>[root@hadoop101 ~]# passwd tangseng
+</code></pre></div></li></ul> <blockquote><p>id查看用户是否存在</p></blockquote> <ul><li><p>基本语法</p> <div class="language-纯文本 extra-class"><pre class="language-text"><code>id 用户名
+</code></pre></div></li> <li><p>实操案例</p> <ul><li>（1）查看用户是否存在</li></ul> <div class="language-纯文本 extra-class"><pre class="language-text"><code>[root@hadoop101 ~]#id tangseng
+</code></pre></div></li></ul> <blockquote><p>cat /etc/passwd 查看创建的所有用户</p></blockquote> <ul><li><p>实操案例</p> <ul><li>(1) 查看创建的所有用户</li></ul> <div class="language-纯文本 extra-class"><pre class="language-text"><code>[root@hadoop101 ~]# cat /etc/passwd
+</code></pre></div></li></ul> <blockquote><p>su(switch user )切换用户</p></blockquote> <ul><li><p>基本语法</p> <div class="language-纯文本 extra-class"><pre class="language-text"><code>su 用户名称      （功能描述：切换用户，只能获得用户的执行权限，不能获得环境变量）
+su - 用户名称    （功能描述：切换到用户并获得该用户的环境变量及执行权限）
+</code></pre></div></li> <li><p>实操案例</p> <ul><li>（1）切换用户</li></ul> <div class="language-纯文本 extra-class"><pre class="language-text"><code>[root@hadoop101 ~]#su tangseng
+[root@hadoop101 ~]#echo $PATH
+/usr/lib64/qt-3.3/bin:/usr/local/sbin:/usr/local/bin:/sbin:/bin:/usr/sbin:/usr/bin:/root/bin
+[root@hadoop101 ~]#exit
+[root@hadoop101 ~]#su - tangseng
+[root@hadoop101 ~]#echo $PATH
+/usr/lib64/qt-3.3/bin:/usr/local/bin:/bin:/usr/bin:/usr/local/sbin:/usr/sbin:/sbin:/home/tangseng/bin
+</code></pre></div><ul><li> (2) exit 回退到上一个用户  </li></ul> <div class="language-纯文本 extra-class"><pre class="language-text"><code>[root@hadoop101 ~]#exit
+</code></pre></div></li></ul> <blockquote><p>userdel删除用户</p></blockquote> <ul><li><p>基本语法</p> <div class="language-纯文本 extra-class"><pre class="language-text"><code>（1）userdel 用户名          （功能描述：删除用户但保存用户主目录）
+​（2）userdel -r 用户名       （功能描述：用户和用户主目录，都删除）
+</code></pre></div></li> <li><p>选项说明</p> <table><thead><tr><th>选项</th> <th>功能</th></tr></thead> <tbody><tr><td>-r</td> <td>删除用户的同时，删除与用户相关的所有文件。</td></tr></tbody></table></li> <li><p>实操案例</p> <ul><li>（1）删除用户但保存用户主目录</li></ul> <div class="language-纯文本 extra-class"><pre class="language-text"><code>[root@hadoop101 ~]#userdel tangseng
+[root@hadoop101 ~]#ll /home/
+</code></pre></div><ul><li>（2）删除用户和用户主目录，都删除</li></ul> <div class="language-纯文本 extra-class"><pre class="language-text"><code>[root@hadoop101 ~]#useradd zhubajie
+[root@hadoop101 ~]#ll /home/
+[root@hadoop101 ~]#userdel -r zhubajie
+[root@hadoop101 ~]#ll /home/
+</code></pre></div></li></ul> <blockquote><p>who 查看登录用户信息</p></blockquote> <ul><li><p>基本语法</p> <div class="language-纯文本 extra-class"><pre class="language-text"><code>（1）whoami           （功能描述：显示自身用户名称）
+​（2）who am i         （功能描述：显示登录用户的用户名）
+</code></pre></div></li> <li><p>案例实操</p> <ul><li>（1）显示自身用户名称</li></ul> <div class="language-纯文本 extra-class"><pre class="language-text"><code>[root@hadoop101 opt]# whoami
+</code></pre></div><ul><li>（2）显示登录用户的用户名</li></ul> <div class="language-纯文本 extra-class"><pre class="language-text"><code>[root@hadoop101 opt]# who am i
+</code></pre></div></li></ul> <blockquote><p>sudo 设置普通用户具有root权限</p></blockquote> <ul><li><p>基本语法</p> <div class="language-纯文本 extra-class"><pre class="language-text"><code>sudo 命令
+</code></pre></div></li> <li><p>实操案例</p> <ul><li>(1) 添加atguigu用户，并对其设置密码</li></ul> <div class="language-纯文本 extra-class"><pre class="language-text"><code>[root@hadoop101 ~]#useradd atguigu
+[root@hadoop101 ~]#passwd atguigu
+</code></pre></div><ul><li>(2)修改配置文件</li></ul> <div class="language-纯文本 extra-class"><pre class="language-text"><code>[root@hadoop101 ~]#vi /etc/sudoers
+</code></pre></div><div class="language-纯文本 extra-class"><pre class="language-text"><code>修改 /etc/sudoers 文件，找到下面一行(91行)，在root下面添加一行，如下
+
+\## Allow root to run any commands anywhere
+root  ALL=(ALL)   ALL
+</code></pre></div></li></ul> <div class="language-纯文本 extra-class"><pre class="language-text"><code>    或者配置成采用sudo命令时，不需要输入密码
+    
+    \## Allow root to run any commands anywhere
+    root   ALL=(ALL)   ALL
+    atguigu  ALL=(ALL)   NOPASSWD:ALL
+    
+    修改完毕，现在可以用atguigu帐号登录，然后用命令 sudo ，即可获得root权限进行操作。
+</code></pre></div><ul><li>(3)用普通用户在/opt目录下创建一个文件夹</li></ul> <div class="language-纯文本 extra-class"><pre class="language-text"><code>    [atguigu@hadoop101 opt]$ sudo mkdir module
+</code></pre></div><blockquote><p>usermod修改用户</p></blockquote> <ul><li><p>基本语法</p> <div class="language-纯文本 extra-class"><pre class="language-text"><code>usermod -g 用户组 用户名
+</code></pre></div></li> <li><p>选项说明</p> <table><thead><tr><th>选项</th> <th>功能</th></tr></thead> <tbody><tr><td>-g</td> <td>修改用户的初始登录组，给定的组必须存在</td></tr></tbody></table></li> <li><p>实操案例</p> <ul><li>（1）将用户加入到用户组</li></ul> <div class="language-纯文本 extra-class"><pre class="language-text"><code>[root@hadoop101 opt]#usermod -g root zhubajie
+</code></pre></div></li></ul> <h2 id="第三节-组管理类命令"><a href="#第三节-组管理类命令" class="header-anchor">#</a> 第三节 组管理类命令</h2> <p>每个用户都有一个用户组，系统可以对一个用户组中的所有用户进行集中管理。不同Linux 系统对用户组的规定有所不同，如Linux下的用户属于与它同名的用户组，这个用户组在创建用户时同时创建。用户组的管理涉及用户组的添加、删除和修改。组的增加、删除和修改实际上就是对/etc/group文件的更新。</p> <blockquote><p>groupadd新增组</p></blockquote> <ul><li><p>基本语法</p> <div class="language-纯文本 extra-class"><pre class="language-text"><code>groupadd 组名
+</code></pre></div></li> <li><p>实操案例</p> <ul><li>（1）添加一个xitianqujing组</li></ul> <div class="language-纯文本 extra-class"><pre class="language-text"><code>[root@hadoop101 opt]#groupadd xitianqujing
+</code></pre></div></li></ul> <blockquote><p>groupdel删除组</p></blockquote> <ul><li><p>基本语法</p> <div class="language-纯文本 extra-class"><pre class="language-text"><code>groupdel 组名
+</code></pre></div></li> <li><p>实操案例</p> <ul><li>（1）删除xitianqujing组</li></ul> <div class="language-纯文本 extra-class"><pre class="language-text"><code>[root@hadoop101 opt]# groupdel xitianqujing
+</code></pre></div></li></ul> <blockquote><p>查看创建了那些组</p></blockquote> <ul><li><p>实操案例</p> <div class="language-纯文本 extra-class"><pre class="language-text"><code>[root@hadoop101 atguigu]# cat  /etc/group
+</code></pre></div></li></ul> <h2 id="第四节-文件权限类命令"><a href="#第四节-文件权限类命令" class="header-anchor">#</a> 第四节 文件权限类命令</h2> <blockquote><p>文件属性信息解读</p></blockquote> <ul><li><p>文件类型和权限的表示</p> <p><img src="/Java-Resource/assets/img/q1_JV7PU5ghrq.2819e110.png" alt=""></p> <ul><li><p>（1） 0首位表示类型 在Linux中第一个字符代表这个文件是目录、文件或链接文件等等</p> <table><thead><tr><th>符号</th> <th>对应文件类型</th></tr></thead> <tbody><tr><td>-</td> <td>代表文件</td></tr> <tr><td>d</td> <td>d 代表目录</td></tr> <tr><td>l</td> <td>链接文档(link file)；</td></tr></tbody></table></li> <li><p>（2）第1-3位确定属主（该文件的所有者）拥有该文件的权限。U →User</p></li> <li><p>（3）第4-6位确定属组（所有者的同组用户）拥有该文件的权限，G→Group</p></li> <li><p>（4）第7-9位确定其他用户拥有该文件的权限 ,   O →Other</p></li></ul></li> <li><p>rwx作用到目录和文件的不同含义</p> <ul><li>作用到文件</li></ul> <div class="language-纯文本 extra-class"><pre class="language-text"><code>[ r ]代表可读(read): 可以读取，查看
+​[ w ]代表可写(write): 可以修改，但是不能删除该文件，对该文件所在的目录有写权限，才能删除.
+​[ x ]代表可执行(execute):可以被系统执行
+</code></pre></div><ul><li>作用到目录</li></ul> <div class="language-纯文本 extra-class"><pre class="language-text"><code>[ r ]代表可读(read): 可以读取，ls查看目录内容
+​[ w ]代表可写(write): 可以修改，目录内创建+删除+重命名目录
+[ x ]代表可执行(execute):可以进入该目录
+</code></pre></div></li> <li><p>实操案例</p> <ul><li>(1)查看文件权限信息</li></ul> <div class="language-纯文本 extra-class"><pre class="language-text"><code>[root@hadoop101 ~]# ll
+总用量 104
+-rw-------. 1 root root 1248 1月  8 17:36 anaconda-ks.cfg
+drwxr-xr-x. 2 root root 4096 1月 12 14:02 dssz
+lrwxrwxrwx. 1 root root  20 1月 12 14:32 houzi -&gt; xiyou/dssz/houge.tx
+
+</code></pre></div><ul><li>(2)文件属性介绍</li></ul> <div class="language-纯文本 extra-class"><pre class="language-text"><code>ls -l
+</code></pre></div><p><img src="/Java-Resource/assets/img/q2_z9ymiP19Gd.e3a0bd0a.png" alt=""></p> <p>** 如果查看到是文件：链接数指的是硬链接个数**
+** 如果查看的是文件夹：链接数指的是子文件夹个数 **​</p></li></ul> <blockquote><p>chmod改变文件权限</p></blockquote> <ul><li><p>基本语法</p> <p><img src="/Java-Resource/assets/img/q3_O5aKWKg3-u.22856ae7.png" alt=""></p> <ul><li>第一种方式变更权限</li></ul> <div class="language-纯文本 extra-class"><pre class="language-text"><code>chmod [{ugoa}{+-=}{rwx}] 文件或目录
+</code></pre></div><ul><li>第二种方式变更权限</li></ul> <div class="language-纯文本 extra-class"><pre class="language-text"><code>chmod [mode=421 ] [文件或目录]
+</code></pre></div></li> <li><p>经验技巧</p> <div class="language-纯文本 extra-class"><pre class="language-text"><code>u:所有者 g:所有组 o:其他人 a:所有人(u、g、o的总和)
+​r=4 w=2 x=1         
+rwx=4+2+1=7
+</code></pre></div></li> <li><p>实操案例</p> <ul><li>（1）修改文件使其所属主用户具有执行权限</li></ul> <div class="language-纯文本 extra-class"><pre class="language-text"><code>[root@hadoop101 ~]# cp xiyou/dssz/houge.txt ./
+[root@hadoop101 ~]# chmod u+x houge.txt
+</code></pre></div><ul><li>（2）修改文件使其所属组用户具有执行权限</li></ul> <div class="language-纯文本 extra-class"><pre class="language-text"><code>[root@hadoop101 ~]# chmod g+x houge.txt
+</code></pre></div><ul><li>（3）修改文件所属主用户执行权限,并使其他用户具有执行权限</li></ul> <div class="language-纯文本 extra-class"><pre class="language-text"><code>[root@hadoop101 ~]# chmod u-x,o+x houge.txt
+</code></pre></div><ul><li>（4）采用数字的方式，设置文件所有者、所属组、其他用户都具有可读可写可执行权限。</li></ul> <div class="language-纯文本 extra-class"><pre class="language-text"><code>[root@hadoop101 ~]# chmod 777 houge.txt
+</code></pre></div><ul><li>（5）修改整个文件夹里面的所有文件的所有者、所属组、其他用户都具有可读写执行权限。</li></ul> <div class="language-纯文本 extra-class"><pre class="language-text"><code>[root@hadoop101 ~]# chmod -R 777 xiyou/
+</code></pre></div></li></ul> <blockquote><p>chown 改变所有者</p></blockquote> <ul><li><p>基本语法</p> <div class="language-纯文本 extra-class"><pre class="language-text"><code>chown [选项] [最终用户] [文件或目录]     （功能描述：改变文件或者目录的所有者）
+</code></pre></div></li> <li><p>选项说明</p> <table><thead><tr><th>选项</th> <th>功能</th></tr></thead> <tbody><tr><td>-R</td> <td>递归操作</td></tr></tbody></table></li> <li><p>实操案例</p> <ul><li>（1）修改文件所有者</li></ul> <div class="language-纯文本 extra-class"><pre class="language-text"><code>[root@hadoop101 ~]# chown atguigu houge.txt 
+[root@hadoop101 ~]# ls -al
+-rwxrwxrwx. 1 atguigu root 551 5月 23 13:02 houge.txt
+</code></pre></div><ul><li>（2）递归改变文件所有者和所有组</li></ul> <div class="language-纯文本 extra-class"><pre class="language-text"><code>[root@hadoop101 xiyou]# ll
+drwxrwxrwx. 2 root root 4096 9月  3 21:20 xiyou
+[root@hadoop101 xiyou]# chown -R atguigu:atguigu xiyou/
+[root@hadoop101 xiyou]# ll
+drwxrwxrwx. 2 atguigu atguigu 4096 9月  3 21:20 xiyou
+</code></pre></div></li></ul> <blockquote><p>chgrp改变所属组</p></blockquote> <ul><li><p>基本语法</p> <div class="language-纯文本 extra-class"><pre class="language-text"><code>chgrp [最终用户组] [文件或目录]   （功能描述：改变文件或者目录的所属组）
+</code></pre></div></li> <li><p>实操案例</p> <ul><li>（1）修改文件的所属组</li></ul> <div class="language-纯文本 extra-class"><pre class="language-text"><code>[root@hadoop101 ~]# chgrp root houge.txt
+[root@hadoop101 ~]# ls -al
+-rwxrwxrwx. 1 atguigu root 551 5月 23 13:02 houge.txt
+
+groupadd 添加组名
+</code></pre></div></li></ul> <h2 id="第五节-搜索查找类命令"><a href="#第五节-搜索查找类命令" class="header-anchor">#</a> 第五节 搜索查找类命令</h2> <blockquote><p>find 查找文件或者目录</p></blockquote> <ul><li><p>基本语法</p> <div class="language-纯文本 extra-class"><pre class="language-text"><code>find指令将从指定目录向下递归地遍历其各个子目录，将满足条件的文件显示在终端。
+find [搜索范围] [选项]
+</code></pre></div></li> <li><p>选项说明</p> <table><thead><tr><th>选项</th> <th>功能</th></tr></thead> <tbody><tr><td>-name&lt;查询方式&gt;</td> <td>按照指定的文件名查找模式查找文件</td></tr> <tr><td>-user&lt;用户名&gt;</td> <td>查找属于指定用户名所有文件</td></tr> <tr><td>-size&lt;文件大小&gt;</td> <td>按照指定的文件大小查找文件。</td></tr></tbody></table></li> <li><p>实操案例</p> <ul><li>（1）按文件名：根据名称查找/目录下的filename.txt文件。</li></ul> <div class="language-纯文本 extra-class"><pre class="language-text"><code>[root@hadoop101 ~]# find xiyou/ -name “*.txt”
+</code></pre></div><ul><li>（2）按拥有者：查找/opt目录下，用户名称为-user的文件</li></ul> <div class="language-纯文本 extra-class"><pre class="language-text"><code>[root@hadoop101 ~]# find opt/ -user atguigu
+</code></pre></div><ul><li>（3）按文件大小：在/home目录下查找大于200m的文件（+n 大于 -n小于  n等于）</li></ul> <div class="language-纯文本 extra-class"><pre class="language-text"><code>[root@hadoop101 ~]find /home -size +204800 
+
+find /path/to/search -type f -size +100M -size -200M
+解释一下上述命令的各个部分：
+
+    /path/to/search：要搜索的路径，可以是目录的路径。
+    -type f：限定 find 命令仅搜索文件而不是目录。
+    -size +100M：指定要搜索的文件大小大于 100MB。
+    -size -200M：指定要搜索的文件大小小于 200MB。
+
+根据您的需求，将 /path/to/search 替换为实际的目录路径，执行该命令后，find 将以递归方式搜索指定路径下的所有文件，并返回文件大小在 100MB 和 200MB 之间的文件列表。
+</code></pre></div></li></ul> <blockquote><p>grep 过滤查找及“|”管道符</p></blockquote> <ul><li><p>基本语法</p> <div class="language-纯文本 extra-class"><pre class="language-text"><code>管道符，“|”，表示将前一个命令的处理结果输出传递给后面的命令处理
+grep 选项 查找内容 源文件    select * from  emp where ename like '%a%'
+
+</code></pre></div></li> <li><p>选项说明</p> <table><thead><tr><th>选项</th> <th>功能</th></tr></thead> <tbody><tr><td>-n</td> <td>显示匹配及行号</td></tr></tbody></table></li> <li><p>实操案例</p> <div class="language-纯文本 extra-class"><pre class="language-text"><code>1.查找指定文件中包含关键词的行：
+cat file.txt | grep &quot;keyword&quot; 
+这将读取 file.txt 文件的内容，并使用 grep 命令搜索包含 &quot;keyword&quot; 的行。
+
+2.过滤出指定文件类型的文件：
+ls -l | grep &quot;.txt&quot;
+这将列出当前目录中的所有文件，并使用 grep 命令过滤出文件名中包含 &quot;.txt&quot; 的文件。
+</code></pre></div></li></ul> <h2 id="第六节-压缩和解压缩命令"><a href="#第六节-压缩和解压缩命令" class="header-anchor">#</a> 第六节 压缩和解压缩命令</h2> <blockquote><p>gzip/gunzip 压缩</p></blockquote> <ul><li><p>基本语法</p> <div class="language-纯文本 extra-class"><pre class="language-text"><code>gzip 文件       （功能描述：压缩文件，只能将文件压缩为*.gz文件）
+gunzip 文件.gz  （功能描述：解压缩文件命令）
+</code></pre></div></li> <li><p>经验技巧</p> <div class="language-纯文本 extra-class"><pre class="language-text"><code>（1）只能压缩文件,不能压缩目录
+（2）不保留原来的文件
+</code></pre></div></li> <li><p>实操案例</p> <ul><li>（1）gzip压缩</li></ul> <div class="language-纯文本 extra-class"><pre class="language-text"><code>[root@hadoop101 ~]# ls
+houge.txt
+[root@hadoop101 ~]# gzip houge.txt
+[root@hadoop101 ~]# ls
+houge.txt.gz
+</code></pre></div><ul><li>（2）gunzip解压缩文件</li></ul> <div class="language-纯文本 extra-class"><pre class="language-text"><code>[root@hadoop101 ~]# gunzip houge.txt.gz 
+[root@hadoop101 ~]# ls
+houge.txt
+</code></pre></div></li></ul> <blockquote><p>zip/unzip压缩</p></blockquote> <ul><li><p>基本语法</p> <div class="language-纯文本 extra-class"><pre class="language-text"><code>zip [选项] XXX.zip 将要压缩的内容     （功能描述：压缩文件和目录的命令）
+​unzip [选项] XXX.zip                （功能描述：解压缩文件）
+</code></pre></div></li> <li><p>选项说明</p> <table><thead><tr><th>zip选项</th> <th>功能</th></tr></thead> <tbody><tr><td>-r</td> <td>压缩目录</td></tr></tbody></table> <table><thead><tr><th>unzip选项</th> <th>功能</th></tr></thead> <tbody><tr><td>-d&lt;目录&gt;</td> <td>指定解压后文件的存放目录</td></tr></tbody></table></li> <li><p>经验技巧</p> <div class="language-纯文本 extra-class"><pre class="language-text"><code>zip 压缩命令在window/linux都通用，**可以压缩目录且保留源文件**。
+</code></pre></div></li> <li><p>实操案例</p> <ul><li>（1）压缩 1.txt 和2.txt，压缩后的名称为mypackage.zip </li></ul> <div class="language-纯文本 extra-class"><pre class="language-text"><code>[root@hadoop101 opt]# touch bailongma.txt
+[root@hadoop101 ~]# zip houma.zip houge.txt bailongma.txt 
+ adding: houge.txt (stored 0%)
+ adding: bailongma.txt (stored 0%)
+[root@hadoop101 opt]# ls
+houge.txt bailongma.txt  houma.zip 
+</code></pre></div><ul><li>（2）解压 mypackage.zip</li></ul> <div class="language-纯文本 extra-class"><pre class="language-text"><code>[root@hadoop101 ~]# unzip houma.zip 
+ Archive: houma.zip
+ extracting: houge.txt        
+ extracting: bailongma.txt    
+[root@hadoop101 ~]# ls
+houge.txt bailongma.txt  houma.zip
+</code></pre></div><ul><li>（3）解压mypackage.zip到指定目录-d</li></ul> <div class="language-纯文本 extra-class"><pre class="language-text"><code>[root@hadoop101 ~]# unzip houma.zip -d /opt
+[root@hadoop101 ~]# ls /opt/
+</code></pre></div></li></ul> <blockquote><p>tar打包</p></blockquote> <ul><li><p>基本语法</p> <div class="language-纯文本 extra-class"><pre class="language-text"><code>tar [选项] XXX.tar.gz 将要打包进去的内容  （功能描述：打包目录，压缩后的文件格式.tar.gz）
+</code></pre></div></li> <li><p>选项说明</p> <table><thead><tr><th>选项</th> <th>功能</th></tr></thead> <tbody><tr><td>-z</td> <td>打包同时压缩</td></tr> <tr><td>-c</td> <td>产生.tar打包文件 (水)</td></tr> <tr><td>-v</td> <td>显示详细信息</td></tr> <tr><td>-f</td> <td>指定压缩后的文件名</td></tr> <tr><td>-x</td> <td>解包.tar文件(火)</td></tr></tbody></table></li> <li><p>实操案例</p> <ul><li>（1）压缩多个文件</li></ul> <div class="language-纯文本 extra-class"><pre class="language-text"><code>[root@hadoop101 opt]# tar -zcvf houma.tar.gz houge.txt bailongma.txt 
+houge.txt
+bailongma.txt
+[root@hadoop101 opt]# ls
+houma.tar.gz houge.txt bailongma.txt 
+</code></pre></div><ul><li>（2）压缩目录</li></ul> <div class="language-纯文本 extra-class"><pre class="language-text"><code>[root@hadoop101 ~]# tar -zcvf xiyou.tar.gz xiyou/
+xiyou/
+xiyou/mingjie/
+xiyou/dssz/
+xiyou/dssz/houge.txt
+</code></pre></div><ul><li>（3）解压到当前目录</li></ul> <div class="language-纯文本 extra-class"><pre class="language-text"><code>[root@hadoop101 ~]# tar -zxvf houma.tar.gz
+</code></pre></div><ul><li>（4）解压到指定目录</li></ul> <div class="language-纯文本 extra-class"><pre class="language-text"><code>[root@hadoop101 ~]# tar -zxvf xiyou.tar.gz -C /opt
+[root@hadoop101 ~]# ll /opt/
+</code></pre></div></li></ul> <p>总结：</p> <ul><li>gzip 主要用于单个文件的压缩，生成 <code>.gz</code> 格式的压缩文件。</li> <li>zip 可以压缩多个文件和目录，并生成 <code>.zip</code> 格式的压缩文件。</li> <li>tar 主要用于将多个文件和目录打包在一起形成一个归档文件，通常与其他压缩工具结合使用。</li></ul> <h2 id="第七节-进程线程类命令"><a href="#第七节-进程线程类命令" class="header-anchor">#</a> 第七节 进程线程类命令</h2> <p>进程是正在执行的一个程序或命令，每一个进程都是一个运行的实体，都有自己的地址空间，并占用一定的系统资源。</p> <blockquote><p>ps (process status 进程状态)查看当前系统进程状态</p></blockquote> <ul><li><p>基本语法</p> <div class="language-纯文本 extra-class"><pre class="language-text"><code>ps -aux | grep xxx     （功能描述：查看系统中所有进程）
+​ps -ef  | grep xxx     （功能描述：可以查看子父进程之间的关系）
+</code></pre></div></li> <li><p>选项说明</p> <table><thead><tr><th>选项</th> <th>功能</th></tr></thead> <tbody><tr><td>-a</td> <td>选择所有进程</td></tr> <tr><td>-u</td> <td>显示所有用户的所有进程</td></tr> <tr><td>-x</td> <td>显示没有终端的进程</td></tr></tbody></table></li> <li><p>功能说明</p> <ul><li>（1）ps -aux显示信息说明</li></ul> <div class="language-纯文本 extra-class"><pre class="language-text"><code>USER：该进程是由哪个用户产生的
+PID：进程的ID号
+​%CPU：该进程占用CPU资源的百分比，占用越高，进程越耗费资源；
+​%MEM：该进程占用物理内存的百分比，占用越高，进程越耗费资源；
+​VSZ：该进程占用虚拟内存的大小，单位KB；
+​RSS：该进程占用实际物理内存的大小，单位KB；
+​TTY：该进程是在哪个终端中运行的。其中tty1-tty7代表本地控制台终端，tty1-tty6是本地的字符界面终端，    tty7是图形终端。pts/0-255代表虚拟终端。
+​STAT：进程状态。常见的状态有：R：运行、S：睡眠、T：停止状态、s：包含子进程、+：位于后台
+​START：该进程的启动时间
+​TIME：该进程占用CPU的运算时间，注意不是系统时间
+​COMMAND：产生此进程的命令名
+</code></pre></div><ul><li>（2）ps -ef显示信息说明</li></ul> <div class="language-纯文本 extra-class"><pre class="language-text"><code>UID：用户ID 
+​PID：进程ID 
+​PPID：父进程ID 
+​C：CPU用于计算执行优先级的因子。数值越大，表明进程是CPU密集型运算，执行优先级会降低；数值越小，表明进程是I/O密集型运算，执行优先级会提高 
+​STIME：进程启动的时间 
+​TTY：完整的终端名称 
+​TIME：CPU时间 
+​CMD：启动进程所用的命令和参数
+</code></pre></div></li> <li><p>经验技巧</p> <div class="language-纯文本 extra-class"><pre class="language-text"><code>如果想查看进程的**CPU**占用率和内存占用率，可以使用aux;
+​如果想查看**进程的父进程ID**可以使用ef;
+</code></pre></div></li> <li><p>实操案例</p> <div class="language-纯文本 extra-class"><pre class="language-text"><code>[root@hadoop101 datas]# ps -aux
+
+</code></pre></div><p><img src="/Java-Resource/assets/img/p1_x5SIiOoWQK.8c3b25a7.png" alt=""></p> <div class="language-纯文本 extra-class"><pre class="language-text"><code>[root@hadoop101 datas]# ps -ef
+</code></pre></div><p><img src="/Java-Resource/assets/img/p2_fJeIsqV1l_.ebfa49a4.png" alt=""></p></li></ul> <blockquote><p>kill终止进程</p></blockquote> <ul><li><p>基本语法</p> <div class="language-纯文本 extra-class"><pre class="language-text"><code> kill [选项] 进程号 （功能描述：通过进程号杀死进程）
+​ killall 进程名称   （功能描述：通过进程名称杀死进程，也支持通配符） 
+</code></pre></div></li> <li><p>选项说明</p> <table><thead><tr><th>选项</th> <th>功能</th></tr></thead> <tbody><tr><td>-9</td> <td>表示强迫进程立即停止</td></tr></tbody></table></li> <li><p>实操案例</p> <ul><li>（1）杀死浏览器进程</li></ul> <div class="language-纯文本 extra-class"><pre class="language-text"><code>[root@hadoop101 桌面]# kill -9 5102
+</code></pre></div><ul><li>（2）通过进程名称杀死进程</li></ul> <div class="language-纯文本 extra-class"><pre class="language-text"><code>[root@hadoop101 桌面]# killall firefox
+</code></pre></div><p>扩展:</p> <div class="language- extra-class"><pre class="language-text"><code>要在 Linux 中查看特定端口（如8080）对应的进程ID，并杀死该进程，可以使用 lsof 命令和 kill 命令。以下是具体步骤：
+sudo lsof -i :8080
+sudo kill &lt;PID&gt;
+</code></pre></div></li></ul> <h2 id="第八节-磁盘分区类命令"><a href="#第八节-磁盘分区类命令" class="header-anchor">#</a> 第八节 磁盘分区类命令</h2> <blockquote><p> df (disk free 空余硬盘)查看磁盘空间使用情况 </p></blockquote> <ul><li><p>基本语法</p> <div class="language-纯文本 extra-class"><pre class="language-text"><code> df 选项 （功能描述：列出文件系统的整体磁盘使用量，检查文件系统的磁盘空间占用情况）
+</code></pre></div></li> <li><p>选项说明</p> <table><thead><tr><th>选项</th> <th>说明</th></tr></thead> <tbody><tr><td>-h</td> <td>以人们较易阅读的 GBytes, MBytes, KBytes 等格式自行显示；</td></tr></tbody></table></li> <li><p>实操案例</p> <ul><li>（1）查看磁盘使用情况</li></ul> <div class="language-纯文本 extra-class"><pre class="language-text"><code>[root@hadoop101 ~]# df -h
+Filesystem   Size Used Avail Use% Mounted on
+/dev/sda2    15G 3.5G  11G 26% /
+tmpfs      939M 224K 939M  1% /dev/shm
+</code></pre></div></li></ul> <blockquote><p>fdisk 查看分区</p></blockquote> <ul><li><p>基本语法</p> <div class="language-纯文本 extra-class"><pre class="language-text"><code> fdisk -l         （功能描述：查看磁盘分区详情）
+</code></pre></div></li> <li><p>选项说明</p> <table><thead><tr><th>选项</th> <th>功能</th></tr></thead> <tbody><tr><td>-l</td> <td>显示所有硬盘的分区列表</td></tr></tbody></table></li> <li><p>经验技巧</p> <ul><li>该命令必须在root用户下才能使用</li></ul></li> <li><p>功能说明</p> <ul><li>（1）Linux分区</li></ul> <div class="language-纯文本 extra-class"><pre class="language-text"><code>Device：分区序列
+​Boot：引导
+​Start：从X磁柱开始
+​End：到Y磁柱结束
+​Blocks：容量
+​Id：分区类型ID
+​System：分区类型
+</code></pre></div></li> <li><p>实操案例</p> <ul><li>（1）查看系统分区情况</li></ul> <div class="language-纯文本 extra-class"><pre class="language-text"><code>[root@hadoop101 /]# fdisk -l
+Disk /dev/sda: 21.5 GB, 21474836480 bytes
+255 heads, 63 sectors/track, 2610 cylinders
+Units = cylinders of 16065 * 512 = 8225280 bytes
+Sector size (logical/physical): 512 bytes / 512 bytes
+I/O size (minimum/optimal): 512 bytes / 512 bytes
+Disk identifier: 0x0005e654
+
+  Device Boot   Start     End   Blocks  Id System
+/dev/sda1  *      1     26   204800  83 Linux
+Partition 1 does not end on cylinder boundary.
+/dev/sda2       26    1332  10485760  83 Linux
+/dev/sda3      1332    1593   2097152  82 Linux swap / Solaris
+</code></pre></div></li></ul></div></section> <footer class="page-edit"><!----> <!----></footer> <div class="page-nav"><p class="inner"><span class="prev"><a href="/Java-Resource/BackendEngineering/7 第七章 远程工具的使用.html" class="prev">
+          远程工具的使用
+        </a></span> <span class="next"><a href="/Java-Resource/BackendEngineering/9 第九章 软件包管理.html">
+          软件包管理
+        </a></span></p></div> <div class="comments-wrapper"><!----></div></main></div> <!----></div> <ul class="sub-sidebar sub-sidebar-wrapper" style="width:0;" data-v-b57cc07c data-v-7dd95ae2></ul></div></div></div><div class="global-ui"><div class="back-to-ceiling" style="right:1rem;bottom:6rem;width:2.5rem;height:2.5rem;border-radius:.25rem;line-height:2.5rem;display:none;" data-v-c6073ba8 data-v-c6073ba8><svg t="1574745035067" viewBox="0 0 1024 1024" version="1.1" xmlns="http://www.w3.org/2000/svg" p-id="5404" class="icon" data-v-c6073ba8><path d="M526.60727968 10.90185116a27.675 27.675 0 0 0-29.21455937 0c-131.36607665 82.28402758-218.69155461 228.01873535-218.69155402 394.07834331a462.20625001 462.20625001 0 0 0 5.36959153 69.94390903c1.00431239 6.55289093-0.34802892 13.13561351-3.76865779 18.80351572-32.63518765 54.11355614-51.75690182 118.55860487-51.7569018 187.94566865a371.06718723 371.06718723 0 0 0 11.50484808 91.98906777c6.53300375 25.50556257 41.68394495 28.14064038 52.69160883 4.22606766 17.37162448-37.73630017 42.14135425-72.50938081 72.80769204-103.21549295 2.18761121 3.04276886 4.15646224 6.24463696 6.40373557 9.22774369a1871.4375 1871.4375 0 0 0 140.04691725 5.34970492 1866.36093723 1866.36093723 0 0 0 140.04691723-5.34970492c2.24727335-2.98310674 4.21612437-6.18497483 6.3937923-9.2178004 30.66633723 30.70611158 55.4360664 65.4791928 72.80769147 103.21549355 11.00766384 23.91457269 46.15860503 21.27949489 52.69160879-4.22606768a371.15156223 371.15156223 0 0 0 11.514792-91.99901164c0-69.36717486-19.13165746-133.82216804-51.75690182-187.92578088-3.42062944-5.66790279-4.76302748-12.26056868-3.76865837-18.80351632a462.20625001 462.20625001 0 0 0 5.36959269-69.943909c-0.00994388-166.08943902-87.32547796-311.81420293-218.6915546-394.09823051zM605.93803103 357.87693858a93.93749974 93.93749974 0 1 1-187.89594924 6.1e-7 93.93749974 93.93749974 0 0 1 187.89594924-6.1e-7z" p-id="5405" data-v-c6073ba8></path><path d="M429.50777625 765.63860547C429.50777625 803.39355007 466.44236686 1000.39046097 512.00932183 1000.39046097c45.56695499 0 82.4922232-197.00623328 82.5015456-234.7518555 0-37.75494459-36.9345906-68.35043303-82.4922232-68.34111062-45.57627738-0.00932239-82.52019037 30.59548842-82.51086798 68.34111062z" p-id="5406" data-v-c6073ba8></path></svg></div></div></div>
+    <script src="/Java-Resource/assets/js/app.6702488f.js" defer></script><script src="/Java-Resource/assets/js/18.591bdd58.js" defer></script><script src="/Java-Resource/assets/js/1.c2c511d6.js" defer></script><script src="/Java-Resource/assets/js/57.4380e7a0.js" defer></script>
+  </body>
+</html>
