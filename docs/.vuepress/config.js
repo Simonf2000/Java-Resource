@@ -152,7 +152,8 @@ module.exports = {                      //./deploy.sh
         children: [
           { title: "Docker", path: "/SpringCloud/day01课件.md" },
           { title: "软件开发介绍", path: "/SpringCloud/软件开发介绍.md" },
-          { title: "跨域请求", path: "/SpringCloud/跨域请求.md" }
+          { title: "跨域请求", path: "/SpringCloud/跨域请求.md" },
+          { title: "权限管理", path: "/SpringCloud/权限管理.md" }
         ],
       }
     ], // 侧边栏配置
