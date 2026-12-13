@@ -150,7 +150,8 @@ module.exports = {                      //./deploy.sh
         path: '/SpringCloud/day01课件',
         collapsable: true, // 不折叠
         children: [
-          { title: "Docker", path: "/SpringCloud/day01课件.md" }
+          { title: "Docker", path: "/SpringCloud/day01课件.md" },
+          { title: "软件开发介绍", path: "/SpringCloud/软件开发介绍.md" }
         ],
       }
     ], // 侧边栏配置
