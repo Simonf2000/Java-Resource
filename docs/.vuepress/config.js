@@ -157,7 +157,8 @@ module.exports = {                      //./deploy.sh
           { title: "Minio", path: "/SpringCloud/Minio.md" },
           { title: "菜单管理", path: "/SpringCloud/菜单管理.md" },
           { title: "分类管理", path: "/SpringCloud/分类管理.md" },
-          { title: "分类品牌管理", path: "/SpringCloud/分类品牌管理.md" }
+          { title: "分类品牌管理", path: "/SpringCloud/分类品牌管理.md" },
+          { title: "Spring Task and Echarts", path: "/SpringCloud/Spring Task and Echarts.md" }
         ],
       }
     ], // 侧边栏配置
