@@ -155,7 +155,8 @@ module.exports = {                      //./deploy.sh
           { title: "跨域请求", path: "/SpringCloud/跨域请求.md" },
           { title: "权限管理", path: "/SpringCloud/权限管理.md" },
           { title: "Minio", path: "/SpringCloud/Minio.md" },
-          { title: "菜单管理", path: "/SpringCloud/菜单管理.md" }
+          { title: "菜单管理", path: "/SpringCloud/菜单管理.md" },
+          { title: "分类管理", path: "/SpringCloud/分类管理.md" }
         ],
       }
     ], // 侧边栏配置
