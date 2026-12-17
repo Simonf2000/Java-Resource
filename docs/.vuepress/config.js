@@ -159,7 +159,10 @@ module.exports = {                      //./deploy.sh
           { title: "分类管理", path: "/SpringCloud/分类管理.md" },
           { title: "分类品牌管理", path: "/SpringCloud/分类品牌管理.md" },
           { title: "Spring Task and Echarts", path: "/SpringCloud/Spring Task and Echarts.md" },
-          { title: "事务失效", path: "/SpringCloud/事务失效.md" }
+          { title: "事务失效", path: "/SpringCloud/事务失效.md" },
+          { title: "Spring Cloud Alibaba（一）", path: "/SpringCloud/day11课件.md" },
+          { title: "Spring Cloud Alibaba（二）", path: "/SpringCloud/day12课件.md" },
+          { title: "Spring Cloud Alibaba（三）", path: "/SpringCloud/day13课件.md" }
         ],
       }
     ], // 侧边栏配置
