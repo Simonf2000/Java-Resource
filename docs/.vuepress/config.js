@@ -166,7 +166,10 @@ module.exports = {                      //./deploy.sh
           { title: "Spring Cache", path: "/SpringCloud/day14课件.md" },
           { title: "商品详情", path: "/SpringCloud/day15-1课件【详情】.md" },
           { title: "缓存穿透、雪崩、击穿", path: "/SpringCloud/day15-2课件【详情优化】.md" },
-          { title: "网关", path: "/SpringCloud/day15-3课件【注册登录】.md" }
+          { title: "网关", path: "/SpringCloud/day15-3课件【注册登录】.md" },
+          { title: "openFeign拦截器", path: "/SpringCloud/day16课件.md" },
+          { title: "订单模块", path: "/SpringCloud/day17课件.md" },
+          { title: "项目部署", path: "/SpringCloud/day18课件.md" }
         ],
       }
     ], // 侧边栏配置
