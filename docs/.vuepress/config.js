@@ -162,7 +162,11 @@ module.exports = {                      //./deploy.sh
           { title: "事务失效", path: "/SpringCloud/事务失效.md" },
           { title: "Spring Cloud Alibaba（一）", path: "/SpringCloud/day11课件.md" },
           { title: "Spring Cloud Alibaba（二）", path: "/SpringCloud/day12课件.md" },
-          { title: "Spring Cloud Alibaba（三）", path: "/SpringCloud/day13课件.md" }
+          { title: "Spring Cloud Alibaba（三）", path: "/SpringCloud/day13课件.md" },
+          { title: "Spring Cache", path: "/SpringCloud/day14课件.md" },
+          { title: "商品详情", path: "/SpringCloud/day15-1课件【详情】.md" },
+          { title: "缓存穿透、雪崩、击穿", path: "/SpringCloud/day15-2课件【详情优化】.md" },
+          { title: "网关", path: "/SpringCloud/day15-3课件【注册登录】.md" }
         ],
       }
     ], // 侧边栏配置
