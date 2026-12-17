@@ -158,7 +158,8 @@ module.exports = {                      //./deploy.sh
           { title: "菜单管理", path: "/SpringCloud/菜单管理.md" },
           { title: "分类管理", path: "/SpringCloud/分类管理.md" },
           { title: "分类品牌管理", path: "/SpringCloud/分类品牌管理.md" },
-          { title: "Spring Task and Echarts", path: "/SpringCloud/Spring Task and Echarts.md" }
+          { title: "Spring Task and Echarts", path: "/SpringCloud/Spring Task and Echarts.md" },
+          { title: "事务失效", path: "/SpringCloud/事务失效.md" }
         ],
       }
     ], // 侧边栏配置
