@@ -171,6 +171,17 @@ module.exports = {                      //./deploy.sh
           { title: "订单模块", path: "/SpringCloud/day17课件.md" },
           { title: "项目部署", path: "/SpringCloud/day18课件.md" }
         ],
+      },
+       {
+        title: "Architect Core Knowledge",
+        path: '/Architect Core Knowledge/day01-MySQL课件',
+        collapsable: true, // 不折叠
+        children: [
+          { title: "MySQL1", path: "/Architect Core Knowledge/day01-MySQL课件.md" },
+          { title: "MySQL2", path: "/Architect Core Knowledge/day02-MySQL课件.md" },
+          { title: "MySQL3", path: "/Architect Core Knowledge/day03-MySQL课件.md" },
+          { title: "ShardingSphere5入门到实战", path: "/Architect Core Knowledge/ShardingSphere5入门到实战.md" }
+        ],
       }
     ], // 侧边栏配置
 
