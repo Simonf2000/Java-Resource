@@ -180,7 +180,8 @@ module.exports = {                      //./deploy.sh
           { title: "MySQL1", path: "/Architect Core Knowledge/day01-MySQL课件.md" },
           { title: "MySQL2", path: "/Architect Core Knowledge/day02-MySQL课件.md" },
           { title: "MySQL3", path: "/Architect Core Knowledge/day03-MySQL课件.md" },
-          { title: "ShardingSphere5入门到实战", path: "/Architect Core Knowledge/ShardingSphere5入门到实战.md" }
+          { title: "ShardingSphere5入门到实战", path: "/Architect Core Knowledge/ShardingSphere5入门到实战.md" },
+          { title: "AbstractQueuedSynchronizer源码扩展", path: "/Architect Core Knowledge/AbstractQueuedSynchronizer源码扩展.md" }
         ],
       }
     ], // 侧边栏配置
