@@ -192,8 +192,7 @@ module.exports = {                      //./deploy.sh
           { title: "Java VisualVM", path: "/Architect Core Knowledge/Java VisualVM.md" },
           { title: "JVM面试题", path: "/Architect Core Knowledge/JVM大厂面试真题.md" },
           { title: "JVM指令手册", path: "/Architect Core Knowledge/尚硅谷_JVM指令手册.md" },
-          { title: "kafka1", path: "/Architect Core Knowledge/1、kafka-day01.md" },
-          { title: "kafka2", path: "/Architect Core Knowledge/2、kafka-day02.md" }
+          { title: "Kafka基础环境安装", path: "/Architect Core Knowledge/Kafka基础环境安装.md" }
         ],
       }
     ], // 侧边栏配置
