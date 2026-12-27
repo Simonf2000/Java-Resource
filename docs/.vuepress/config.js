@@ -188,7 +188,10 @@ module.exports = {                      //./deploy.sh
           { title: "ShardingSphere5入门到实战", path: "/Architect Core Knowledge/ShardingSphere5入门到实战.md" },
           { title: "AbstractQueuedSynchronizer源码扩展", path: "/Architect Core Knowledge/AbstractQueuedSynchronizer源码扩展.md" },
           { title: "JVM", path: "/Architect Core Knowledge/jvm.md" },
-          { title: "JUC", path: "/Architect Core Knowledge/JUC.md" }
+          { title: "JUC", path: "/Architect Core Knowledge/JUC.md" },
+          { title: "Java VisualVM", path: "/Architect Core Knowledge/Java VisualVM.md" },
+          { title: "JVM面试题", path: "/Architect Core Knowledge/JVM大厂面试真题.md" },
+          { title: "JVM指令手册", path: "/Architect Core Knowledge/尚硅谷_JVM指令手册.md" }
         ],
       }
     ], // 侧边栏配置
