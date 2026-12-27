@@ -9,7 +9,12 @@ module.exports = {                      //./deploy.sh
       extendMarkdown: md => {
         md.use(require("markdown-it-disable-url-encode"));
       }
-    },  
+    },
+    chainWebpack: config => {
+      config.module
+        .rule('images')
+        .test(/\.(png|jpe?g|gif|webp)(\?.*)?$/);
+    },
     themeConfig: {
       nav: [
         { text: '首页', link: '/' },
